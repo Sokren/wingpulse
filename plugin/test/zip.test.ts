@@ -4,11 +4,17 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { homedir, tmpdir, userInfo } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import { crc32, inflateRawSync } from "node:zlib";
+
+// Valeurs lues sur la machine qui lance le test : rien de personnel n'est écrit dans le dépôt.
+const escapeRe = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const NAME_RE = new RegExp(`\\b${escapeRe(userInfo().username)}\\b`, "i");
+const HOME = homedir();
+const EMAIL_RE = /[\w.+-]+@[\w-]+\.[a-z]{2,}/i;
 
 function readZip(zip: Buffer): Map<string, Buffer> {
 	const out = new Map<string, Buffer>();
@@ -42,7 +48,13 @@ test("zip des testeurs : README + dossier WingPulse/, rien de personnel, emprein
 		for (const n of names.slice(1)) assert.match(n, /^WingPulse\/(plugin\.json|package\.json|(src|core)\/[a-z-]+\.ts|ui\/(overlay\/)?[a-z0-9.-]+|overlay-window\/WingPulseOverlay\.exe)$/, n);
 		for (const need of ["WingPulse/plugin.json", "WingPulse/src/main.ts", "WingPulse/core/index.ts", "WingPulse/ui/index.html", "WingPulse/ui/i18n.js"]) assert.ok(files.has(need), need);
 		assert.deepEqual(files.get("WingPulse/ui/app.js"), readFileSync(new URL("../ui/app.js", import.meta.url)));
-		for (const [n, data] of files) assert.doesNotMatch(data.toString("utf8"), /\bremis?\b|Users\\|@gmail|wingpulse\.[a-z]+\.(fr|com|net)/i, n);
+		for (const [n, data] of files) {
+			const text = data.toString("utf8");
+			assert.doesNotMatch(text, NAME_RE, n);
+			assert.ok(!text.includes(HOME), n);
+			// L'exécutable est binaire : l'adresse n'y est cherchée que dans les fichiers texte.
+			if (!n.endsWith(".exe")) assert.doesNotMatch(text, EMAIL_RE, n);
+		}
 		execFileSync(process.execPath, [tool, dir]);
 		assert.equal(readFileSync(join(dir, `WingPulse-${version}.zip.sha256.txt`), "utf8"), sha);
 	} finally {
