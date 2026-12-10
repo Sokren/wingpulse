@@ -1,6 +1,6 @@
 {
 	"name": "WingPulse",
-	"version": "0.2.1",
+	"version": "0.3.0",
 	"description": "Partage tes vitaux en paliers avec les alliés de ton groupe, chiffrés de bout en bout.",
 	"access": "read",
 	"rights": [
