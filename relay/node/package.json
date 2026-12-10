@@ -1,0 +1,11 @@
+{
+	"name": "@wingpulse/relay-node",
+	"version": "0.3.0",
+	"private": true,
+	"type": "module",
+	"license": "MPL-2.0",
+	"description": "Relais aveugle pour VPS (derrière Caddy) ou PC du chef : serveur ws autour des règles de core/.",
+	"engines": { "node": ">=24" },
+	"bin": { "wingpulse-relay": "./src/main.ts" },
+	"dependencies": { "@wingpulse/core": "0.1.0", "ws": "^8.18.0" }
+}

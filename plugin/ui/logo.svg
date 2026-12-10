@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 10 100 100" width="100" height="100" role="img">
+	<!-- © Sokren, tous droits réservés. Logo non couvert par la licence MPL-2.0 du projet (voir README). — WingPulse, icône de la page, sans cadre, fond transparent. Le pouls est un trou dans l'aile. -->
+	<title>WingPulse</title>
+	<defs>
+		<mask id="wp-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="120">
+			<path d="M60 16 L104 98 L60 82 L16 98 Z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+			<path d="M10 66 H42 L50 52 L59 80 L68 44 L76 66 H110" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+		</mask>
+	</defs>
+	<path d="M60 16 L104 98 L60 82 L16 98 Z" fill="#e2b84a" stroke="#e2b84a" stroke-width="4" stroke-linejoin="round" mask="url(#wp-cut)"/>
+</svg>

@@ -1,0 +1,54 @@
+# SPDX-License-Identifier: MPL-2.0
+# Déploie le relais Cloudflare à la demande (onglet Actions → « Déployer le relais Cloudflare » → Run workflow).
+# Secrets du dépôt (Settings → Secrets and variables → Actions), jamais dans les fichiers :
+#   CLOUDFLARE_API_TOKEN   jeton Cloudflare « Edit Cloudflare Workers » limité au compte et à la zone du relais
+#   CLOUDFLARE_ACCOUNT_ID  identifiant du compte Cloudflare
+#   RELAY_DOMAIN           nom du relais, par exemple relais.mon-org.example
+name: Déployer le relais Cloudflare
+
+on:
+  workflow_dispatch:
+    inputs:
+      # Annonce de mise à jour signée par l'auteur : copier les trois valeurs des notes de version (vides = aucune).
+      latest_version:
+        description: "Annonce : LATEST_VERSION (notes de version, facultatif)"
+        type: string
+        default: ""
+      latest_sha256:
+        description: "Annonce : LATEST_SHA256"
+        type: string
+        default: ""
+      latest_sig:
+        description: "Annonce : LATEST_SIG"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: relais-cloudflare
+  cancel-in-progress: false
+
+jobs:
+  deployer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npm test
+      - name: Déployer
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          RELAY_DOMAIN: ${{ secrets.RELAY_DOMAIN }}
+          LATEST_VERSION: ${{ inputs.latest_version }}
+          LATEST_SHA256: ${{ inputs.latest_sha256 }}
+          LATEST_SIG: ${{ inputs.latest_sig }}
+        run: node tools/deployer-cloudflare.mjs ${{ inputs.latest_sig != '' && '--announce' || '' }}

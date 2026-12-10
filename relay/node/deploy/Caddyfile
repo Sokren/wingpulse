@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: MPL-2.0
+# Caddy devant le relais WingPulse : TLS 1.3, certificat Let's Encrypt automatique, seulement les routes du relais.
+# Le domaine vient de RELAY_DOMAIN (.env). Pas de directive `log` : aucun journal d'accès (IP, horaires).
+{
+	admin off
+}
+
+{$RELAY_DOMAIN} {
+	tls {
+		protocols tls1.3
+	}
+	# Salons (/v1/<32 hexa>, WebSocket), version du plugin (/v1/version) et du relais (/v1/relay).
+	@relais path_regexp ^/v1/([0-9a-f]{32}|version|relay)$
+	handle @relais {
+		reverse_proxy relay:8787
+	}
+	handle {
+		respond 404
+	}
+}

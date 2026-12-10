@@ -1,0 +1,34 @@
+/* SPDX-License-Identifier: MPL-2.0 — overlay de stream (source navigateur OBS de 300 × 850 à 100 % pour 24 joueurs ; moins haute, colonnes côte à côte). Rien ne bouge ni ne clignote. */
+html,body{margin:0;height:100%;background:transparent;overflow:hidden}
+body{box-sizing:border-box;padding:8px;font-family:"Segoe UI",system-ui,sans-serif}
+
+.ov{--os:1;display:flex;align-items:flex-start;gap:calc(var(--os)*10px)}
+.col{flex:none;display:flex;flex-direction:column;gap:calc(var(--os)*3px);color:#fff}
+.ov:empty{display:none}
+.p{--c:#22c38e;display:flex;align-items:center;gap:calc(var(--os)*8px);font-size:calc(var(--os)*17px);line-height:1.2}
+.p.warn{--c:#f2a531}.p.bad,.p.down{--c:#ff4d4f}.p.dead{--c:#7d8692}
+.p .nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 1px 2px #000c}
+.p.dead .nm{text-decoration:line-through;color:#9aa3ae}
+.p .st{font-size:.68em;font-weight:800;letter-spacing:.1em;color:var(--c);white-space:nowrap}
+.p .crans{display:flex;gap:calc(var(--os)*2px);flex:none}
+.p .crans i{width:calc(var(--os)*9px);height:calc(var(--os)*5px);border-radius:1px;background:#ffffff30}
+.p .crans i.on{background:var(--c)}
+.p .kit{flex:none;width:calc(var(--os)*18px);height:calc(var(--os)*18px);display:grid;place-items:center}
+.p .kit svg{width:100%;height:100%;filter:drop-shadow(0 0 1px #000)}
+.p .kit .bag{fill:#fff}.p .kit .sign{fill:#0b0f14}
+.p .gap{flex:1}
+
+/* A. Liste fine : une ligne par joueur, liseré de couleur à gauche, fond sombre (désactivable) */
+.col.vA{width:calc(var(--os)*240px)}
+.vA .p{background:rgba(8,11,16,.72);border-left:calc(var(--os)*3px) solid var(--c);border-radius:calc(var(--os)*3px);padding:calc(var(--os)*3px) calc(var(--os)*8px)}
+.vA .p.me .nm{color:#e2b84a}
+.vA .p.down{background:rgba(120,20,20,.75)}
+.col.vA.nobg .p,.col.vA.nobg .p.down{background:transparent}
+
+/* C. Barre sous le pseudo : façon HUD, sans fond (activable) ; mêmes dimensions avec ou sans fond */
+.col.vC{width:calc(var(--os)*220px);gap:calc(var(--os)*7px);border-radius:calc(var(--os)*5px);padding:calc(var(--os)*8px) calc(var(--os)*10px)}
+.col.vC.bg{background:rgba(8,11,16,.72)}
+.vC .p{flex-wrap:wrap;row-gap:calc(var(--os)*2px)}
+.vC .p .crans{order:3;flex-basis:100%}
+.vC .p .crans i{flex:1;height:calc(var(--os)*4px)}
+.vC .p.me .nm{color:#e2b84a}

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.log
+.wrangler/
+# Configuration de déploiement personnelle (domaine) : jamais dans git
+relay/cloudflare/wrangler.local.jsonc
+# Produit par tools/deployer-cloudflare.mjs (contient le domaine), effacé après usage
+relay/cloudflare/wrangler.deploy.jsonc
+# Réglages du VPS (domaine, version annoncée)
+relay/node/deploy/.env
+
+# Overlay par-dessus le jeu : helper WingPulseOverlay.exe (build : npm run overlay:build), jamais dans git
+plugin/overlay-window/bin/
+plugin/overlay-window/obj/
+plugin/overlay-window/WingPulseOverlay.exe

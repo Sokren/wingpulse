@@ -1,0 +1,10 @@
+{
+	"name": "@wingpulse/plugin",
+	"version": "0.2.1",
+	"private": true,
+	"type": "module",
+	"license": "MPL-2.0",
+	"description": "Plugin de l'appli : lit le flux de l'appli, parle au relais, sert la page locale. Aucune dépendance npm.",
+	"engines": { "node": ">=24" },
+	"dependencies": { "@wingpulse/core": "0.1.0" }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; script-src 'self'; style-src 'self'; connect-src ws://127.0.0.1:* ws://localhost:*">
+<link rel="stylesheet" href="settings.css">
+</head>
+<body>
+	<header><img src="logo.svg" alt="" width="22" height="22"><span>WingPulse</span></header>
+	<section id="dial" hidden>
+		<label for="mode" data-t="mode">Demandes affichées</label>
+		<select id="mode">
+			<option value="both" data-t="both">Médecin et renfort</option>
+			<option value="medic" data-t="medic">Médecin</option>
+			<option value="backup" data-t="backup">Renfort</option>
+		</select>
+	</section>
+	<section>
+		<label for="token" data-t="token">Jeton externe de l'appli</label>
+		<input id="token" type="password" autocomplete="off" spellcheck="false">
+		<p class="help" data-t="tokenHelp">Dans SC Telemetry Deck : crée un jeton externe, coche « Interroger WingPulse », colle-le ici. Gardé pour toutes les touches.</p>
+	</section>
+	<details>
+		<summary data-t="advanced">Avancé</summary>
+		<label for="appUrl" data-t="appUrl">Adresse de l'appli</label>
+		<input id="appUrl" placeholder="http://127.0.0.1:8743" spellcheck="false">
+		<label for="pluginId" data-t="pluginId">Nom du dossier du plugin</label>
+		<input id="pluginId" placeholder="WingPulse" spellcheck="false">
+	</details>
+	<p id="saved" class="help" aria-live="polite"></p>
+	<script src="settings.js"></script>
+</body>
+</html>

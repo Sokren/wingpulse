@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- SPDX-License-Identifier: MPL-2.0 -->
+  <!-- Helper de l'overlay : fenêtre transparente, au-dessus du jeu, qui laisse passer les clics.
+       Lit /api/overlay du plugin et dessine les lignes. Publié seul (un seul .exe, runtime inclus). -->
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>WingPulseOverlay</AssemblyName>
+    <RootNamespace>WingPulse.Overlay</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <DebugType>none</DebugType>
+    <Version>0.2.1</Version>
+  </PropertyGroup>
+
+</Project>

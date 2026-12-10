@@ -1,0 +1,180 @@
+{
+	"name": "WingPulse",
+	"version": "0.2.1",
+	"description": "Partage tes vitaux en paliers avec les alliés de ton groupe, chiffrés de bout en bout.",
+	"access": "read",
+	"rights": [
+		"read.character",
+		"read.events"
+	],
+	"contract": "1.16.0",
+	"run": {
+		"exec": "node",
+		"args": [
+			"src/main.ts"
+		]
+	},
+	"page": {},
+	"commands": {
+		"view": {},
+		"profile": {
+			"args": {
+				"nick": "string",
+				"role": "integer?"
+			}
+		},
+		"display": {
+			"args": {
+				"theme": "string",
+				"lang": "string"
+			}
+		},
+		"overlay": {
+			"args": {
+				"ok": "boolean"
+			}
+		},
+		"create": {
+			"args": {
+				"host": "string",
+				"maxMembers": "integer?",
+				"org": "string?",
+				"backupTtl": "integer?"
+			}
+		},
+		"join": {
+			"args": {
+				"link": "string"
+			}
+		},
+		"leave": {},
+		"request_medic": {
+			"external": true,
+			"description": "Appeler un médecin / Call a medic"
+		},
+		"cancel_medic": {
+			"external": true,
+			"description": "Annuler ma demande de médecin / Cancel my medic call"
+		},
+		"request_backup": {
+			"external": true,
+			"description": "Demander du renfort / Ask for backup"
+		},
+		"cancel_backup": {
+			"external": true,
+			"description": "Annuler ma demande de renfort / Cancel my backup call"
+		},
+		"answer": {
+			"args": {
+				"kind": "string",
+				"ally": "string"
+			},
+			"external": true,
+			"description": "J'y vais, j'arrive / On my way"
+		},
+		"arrived": {
+			"args": {
+				"kind": "string",
+				"ally": "string"
+			},
+			"external": true,
+			"description": "Soigné, je suis là (clôt la demande) / Healed, here (closes the call)"
+		},
+		"unanswer": {
+			"args": {
+				"kind": "string"
+			},
+			"external": true,
+			"description": "Je n'y vais plus / Not coming anymore"
+		},
+		"resume": {
+			"external": true,
+			"description": "Reprendre après la pause / Resume after the pause"
+		},
+		"admit": {
+			"args": {
+				"pub": "string"
+			}
+		},
+		"refuse": {
+			"args": {
+				"pub": "string"
+			}
+		},
+		"exclude": {
+			"args": {
+				"ally": "string"
+			}
+		},
+		"backup_ttl": {
+			"args": {
+				"min": "integer"
+			}
+		},
+		"update_check": {},
+		"update_auto": {
+			"args": {
+				"on": "boolean"
+			}
+		},
+		"org": {
+			"args": {
+				"name": "string"
+			}
+		},
+		"squad": {
+			"args": {
+				"index": "integer",
+				"type": "string",
+				"name": "string?"
+			}
+		},
+		"assign": {
+			"args": {
+				"ally": "string",
+				"squad": "integer"
+			}
+		},
+		"order": {
+			"args": {
+				"ids": "string"
+			}
+		},
+		"tpl_save": {
+			"args": {
+				"name": "string",
+				"org": "string?"
+			}
+		},
+		"tpl_use": {
+			"args": {
+				"name": "string"
+			}
+		},
+		"tpl_delete": {
+			"args": {
+				"name": "string"
+			}
+		},
+		"tpl_import": {
+			"args": {
+				"text": "string"
+			}
+		},
+		"stream": {
+			"args": {
+				"on": "boolean?",
+				"port": "integer?",
+				"delay": "integer?",
+				"style": "string?",
+				"bg": "boolean?",
+				"scale": "integer?"
+			}
+		},
+		"stream_deck_link": {
+			"args": {},
+			"external": true,
+			"description": "Clé du flux d'état pour l'extension Stream Deck / State stream key for the Stream Deck extension"
+		}
+	}
+}

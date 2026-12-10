@@ -1,0 +1,14 @@
+{
+	"name": "@wingpulse/relay-cloudflare",
+	"version": "0.3.0",
+	"private": true,
+	"type": "module",
+	"license": "MPL-2.0",
+	"description": "Relais aveugle sur Cloudflare : Worker + Durable Object (Hibernation) autour des règles de core/. Déployé par l'org, jamais par l'auteur.",
+	"dependencies": {
+		"@wingpulse/core": "0.1.0"
+	},
+	"devDependencies": {
+		"wrangler": "4.169.0"
+	}
+}

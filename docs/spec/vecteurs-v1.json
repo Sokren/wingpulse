@@ -1,0 +1,1865 @@
+{
+	"protocol": "wingpulse v1 (brouillon 5)",
+	"generated_by": "tools/vecteurs/generer.mjs",
+	"inputs": {
+		"s": "000102030405060708090a0b0c0d0e0f",
+		"t0": 1796000000,
+		"chef": "Vortex",
+		"k_grp": {
+			"1": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+			"2": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2"
+		},
+		"expires": 1796007200
+	},
+	"derived": {
+		"room_id": "2ceb46d0c1b13300800768c3f5ebff1f",
+		"relay_auth": "6ec7478fd6ecd745b93f3f7f088328c2e5f7887ed5dce020ff7162aeb3dec511",
+		"link": "wingpulse://relay.example/#aaaqeayeaudaocajbifqydiob6firy65oqe7dfp5klns2pf2lvzmuzyjx4ozieq36n2iqanub5xvy62oscn34776itcgliraan6wbdxdlcl5ghxzolyh65ejfsypopytnmgokia",
+		"members": {
+			"Vortex": {
+				"ed_seed": "0101010101010101010101010101010101010101010101010101010101010101",
+				"ed_pub": "8a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c",
+				"x_seed": "1111111111111111111111111111111111111111111111111111111111111111",
+				"x_pub": "7b4e909bbe7ffe44c465a220037d608ee35897d31ef972f07f74892cb0f73f13",
+				"member_id": "34750f98bd59fcfc",
+				"fingerprint": "3475"
+			},
+			"Talia": {
+				"ed_seed": "0202020202020202020202020202020202020202020202020202020202020202",
+				"ed_pub": "8139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394",
+				"x_seed": "1212121212121212121212121212121212121212121212121212121212121212",
+				"x_pub": "052a50773ac8d91773f2dc9662e12f0defe915e415b8a1c8e20a5a3d6ab2b843",
+				"member_id": "6a3803d5f059902a",
+				"fingerprint": "6A38"
+			},
+			"Iskra": {
+				"ed_seed": "0303030303030303030303030303030303030303030303030303030303030303",
+				"ed_pub": "ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1",
+				"x_seed": "1313131313131313131313131313131313131313131313131313131313131313",
+				"x_pub": "197fc2c567dc03ee2aadf0ed86681dac24daa76e83ca555875dd3be7376e5306",
+				"member_id": "b62e867fa2f33afe",
+				"fingerprint": "B62E"
+			},
+			"Orin": {
+				"ed_seed": "0404040404040404040404040404040404040404040404040404040404040404",
+				"ed_pub": "ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c",
+				"x_seed": "1414141414141414141414141414141414141414141414141414141414141414",
+				"x_pub": "18a6f8c1a7fddf22bd410138f79f7298cd38d1d0a542d4266d556be8609d8862",
+				"member_id": "c5b940ed3f65c391",
+				"fingerprint": "C5B9"
+			},
+			"Intrus": {
+				"ed_seed": "0505050505050505050505050505050505050505050505050505050505050505",
+				"ed_pub": "6e7a1cdd29b0b78fd13af4c5598feff4ef2a97166e3ca6f2e4fbfccd80505bf1",
+				"x_seed": "1515151515151515151515151515151515151515151515151515151515151515",
+				"x_pub": "bce059bf5b2ab7a91f3e863acf0c84d3ebbe04ca8490094b052b5b15afab1743",
+				"member_id": "7599776c3085e3f9",
+				"fingerprint": "7599"
+			},
+			"Iskra2": {
+				"ed_seed": "0606060606060606060606060606060606060606060606060606060606060606",
+				"ed_pub": "8a875fff1eb38451577acd5afee405456568dd7c89e090863a0557bc7af49f17",
+				"x_seed": "1616161616161616161616161616161616161616161616161616161616161616",
+				"x_pub": "7f442fb4ecc9dd6cde4635881fbe2bb433b67b004935c4330d21e36f681a0e12",
+				"member_id": "72456720412037a6",
+				"fingerprint": "7245"
+			}
+		}
+	},
+	"member_talia": [
+		{
+			"id": "K01",
+			"desc": "Chef → Talia : première clé de groupe (époque 1)",
+			"receiver_now": 1796000001,
+			"len": 200,
+			"hex": "010300018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000016b0cc9018139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b3946e7b0b79faa347234ee1dcb5ff09a1551308afa9bc4ec4c533284c52d71cc3e50175c12d0adf62793c8cd308c5b0d28424b68233ce06c6bc5936007276b04077350eaadb761069ed901a11cd6361f2db610cf74604f4248974f097099791d0a2d2eece0a8950cb54a7dedd15665a3b98e679634bbb07a24bd9104f0e",
+			"expect": {
+				"result": "clé installée",
+				"epoch": 1
+			}
+		},
+		{
+			"id": "V01",
+			"desc": "Chef : état normal",
+			"receiver_now": 1796000002,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000026b0cc9029e5e7d0903847be230ffe3d11cf0763a503b2703c13324d4c1bea5d094002b0bef3f0b85a938b86a7bec39a674d0773fb39bb481a21ad0fce77aaf8ed64d1cb1e5ec9ed8341afc22541e65c23c82b13484f2a3f226cb47f4f317d63f52f60352a2a3311a2c0eefaba063fdddbdba244a1969fc13b60191149c4f18f0b62b9a457422b7a9ed382dba7875b020442653f25edba993d664c21d72b50f0a",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "5/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 0,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Vortex",
+					"squad": 0,
+					"backup_ttl_min": 10,
+					"announce": null
+				}
+			}
+		},
+		{
+			"id": "V02",
+			"desc": "Orin : 2/5, renfort n° 1, accepte l'overlay",
+			"receiver_now": 1796000003,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000016b0cc9032254517bed17ad83d18e6af883f357d5217cf40e6b2b6b8cff6f0e3221c4f11751e982329f1965277ffe613a10a3c63a4cb3351b0962ad4b43815e91b93975fb11428383d0f5f8d8d99889ba1e1ebc2275a6dc39cf7918156da0e62426847fcc3a23edeeae289b3650d520f443a4e7a1475b9b6b6bd854c2bc4aa84b941f85cdcd1bad3d8a1bda955201b1d417c0d6d162339e7e1e64a7961266f708",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "2/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 4,
+					"medic_request": null,
+					"backup_request": 1,
+					"overlay_ok": true,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Orin",
+					"squad": 0
+				}
+			}
+		},
+		{
+			"id": "V03",
+			"desc": "Iskra : « J'arrive » sur le renfort n° 1 d'Orin",
+			"receiver_now": 1796000004,
+			"len": 200,
+			"hex": "01010001ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1000000016b0cc9045234400bfbb63d3732579f2106e85b2097992cd7f12ece53f7b8c94110327574ae33e208a9008c1b9b119b907e2ffe36dd9935fdb548ffb871e71e5754170d3896e2ad55880fa7e87ce0775cc039ff14a840eb653c9a0ddc8a8112df6d0219ff4dc5975e175416038a45538935095a9bed95c5b5ec26570b4c9bc28e64c851069157b2317dd86515289aaa131b411effb7cd7fd51dd7bdfb0353e409",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "3/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 5,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": {
+						"member_id": "c5b940ed3f65c391",
+						"req": 1,
+						"done": false
+					},
+					"nick": "Iskra",
+					"squad": 0
+				}
+			}
+		},
+		{
+			"id": "V04",
+			"desc": "Orin : 1/5, à pied, médecin n° 1 + renfort",
+			"receiver_now": 1796000005,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000026b0cc9053dbe2b052cc0c1b5ed83643e59a5ea41ae69f95920219a08af21c6d4b45eb7fae6a83c6b69c6d9809acb708988382070995d2f3cab5a2114ef94918325d6cf0ade109377bf03f9c5f166c127bbfac267f626cfdb938648cd6bc72a776069cd211b8a2d40dd004c91f46f3e81843f98cc02356a097e5dc09f9a0d3dda878fd6d4e20b82e35504bc5d98d8825f748706de7e51aecaf6e36859d8884f01",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "1/5",
+					"locomotion": "à pied",
+					"presence": "actif",
+					"role": 4,
+					"medic_request": 1,
+					"backup_request": 1,
+					"overlay_ok": true,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Orin",
+					"squad": 0
+				}
+			}
+		},
+		{
+			"id": "V05",
+			"desc": "Iskra : « J'y vais » sur le médecin n° 1 d'Orin",
+			"receiver_now": 1796000006,
+			"len": 200,
+			"hex": "01010001ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1000000026b0cc906cd021a42a97715a8b5debfe87ef05da314e54127ed3b29d483f88615f6488adf06bcbb9c6ba2797ce83ce31d3b6f5d2163d2f24705cfaed03996d85f3ba41b08fd5ab13ab1257c558aa83898c1895e2b3943c7fc0782b4efb2396d1308ec4801900361dde5bf7e40be925b0782a24c62dbc50d71d4635d7cd43667ecffde46296d444bc6102406995a2bcea1de20b8a23b40c5987a92d1a2e43e4f01",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "3/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 5,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": {
+						"member_id": "c5b940ed3f65c391",
+						"req": 1,
+						"done": false
+					},
+					"ack_backup": null,
+					"nick": "Iskra",
+					"squad": 0
+				}
+			}
+		},
+		{
+			"id": "V06",
+			"desc": "Orin : pause (vitaux non partagés)",
+			"receiver_now": 1796000007,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000036b0cc907db1686ffe9f6db72c4bed199fed26f52ce9cbf39b35cd15fb4d94d4fb318671d963f9c7da0c2673d8f271d5fe002eec03e9e989458c618f4d845b1dca1d32ef83ed8d68414330e65b1704a72132bef0a73143b9c1c207bf778f6cedfcbac4146337f14e3835290f4ca153af39ae9170d9ad93277583e36f87141169a62ab5cf77bfaf9109148b3ec86ecb70780ebf8466b89c547a7c89012f730b600",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "non partagé",
+					"locomotion": "non partagé",
+					"presence": "pause",
+					"role": 4,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Orin",
+					"squad": 0
+				}
+			}
+		},
+		{
+			"id": "V07",
+			"desc": "Orin : mort pendant la pause, médecin n° 2",
+			"receiver_now": 1796000008,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000046b0cc90828cc3dc9069bb50a650b8a33b50539cb4ec548593eaf3641d92140a9b7b7bca046ab9fdf8c34ea96fef94ce0560e2fbd98de7df6d3648748520b38461cbcf5d58883e3a0cf99ebc26038ca5a88c4caf3687e1c7024b9d07aeea4a7065b520a17fe117432b46d02d3d3e4a6a97787351b801945de8e02921e09505eb2912da686592d49fbbb0f261ae7ea775e13acbfe057b1050f06fd458d9b45470f",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "0/5 mort",
+					"locomotion": "non partagé",
+					"presence": "pause",
+					"role": 4,
+					"medic_request": 2,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Orin",
+					"squad": 0
+				}
+			}
+		},
+		{
+			"id": "V09",
+			"desc": "Orin : au sol (ACTOR_DOWNED), santé 0, médecin n° 3",
+			"receiver_now": 1796000009,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000056b0cc909d95a72e882ae1ec1b9b4212716edcc08455f7c7ebb6aecf029ead0d1e32c736095ac6732ed27ceac4774a6b33b39547c04f79fc76fafb283ee1a3a962eb0b7a3af34fbb1825a9795344265ba7ec61dbb210e8e06cba4c03dca19e6f1b95f96c010985d22fd08ad9730c82abf661c2560017bf6a071fb591dbbfbda85cc229ed5d003849c914e0ee55de17ef943bf36c826bbd5f8d536f0a8e1af3700",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "0/5 au sol",
+					"locomotion": "au sol",
+					"presence": "actif",
+					"role": 4,
+					"medic_request": 3,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Orin",
+					"squad": 0
+				}
+			}
+		},
+		{
+			"id": "V11",
+			"desc": "Orin : au sol pendant la pause (reste visible)",
+			"receiver_now": 1796000010,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000066b0cc90a3b3a7eaa472f43acdc89e37a5c78c410c2ecc1aa6d47d8accdcd651d81e89a77742e9ac66b97bf8155092d8078c42e6372af93118d1210027a0be063262fcd3dfd58faa8287a0e7e4db9bec3be675a72fdcf383adcc8601b491b9fa9e5e08261d3c227f824a046c8df0296c5516a3dd4d8234f2e7c41fd29277acf5cb6427329933a37b9da64ccf8e9481a42c27dfbf5528fcb212e287c9e1cf29e0d",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "0/5 au sol",
+					"locomotion": "au sol",
+					"presence": "pause",
+					"role": 4,
+					"medic_request": 3,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Orin",
+					"squad": 0
+				}
+			}
+		},
+		{
+			"id": "V10",
+			"desc": "Chef : durée de vie du renfort réglée à 30 min",
+			"receiver_now": 1796000011,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000036b0cc90b6c31f3d4edc582bb1c55c64ecd8487ef458b204cd83c56efd605f03e5ee45d1093fd4c194daa0e14d05dbbdd47b4207d75a039bcfaa720241f2bb614b84f03aaad2cc7de67324f41d97bde8725181b71bb61837deec0dd7fe440a57ccfd62bdf3ea97f91f480c40acfa6485e89042032c709b701d928a0afc01e6cd6e91008353caf64794f1b84e146ede502e0c2141923009c21fd0909029f5b1502",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "5/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 0,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Vortex",
+					"squad": 0,
+					"backup_ttl_min": 30,
+					"announce": null
+				}
+			}
+		},
+		{
+			"id": "V12",
+			"desc": "Iskra : « Soigné » sur le médecin n° 3 d'Orin (clôture, brouillon 4)",
+			"receiver_now": 1796000012,
+			"len": 200,
+			"hex": "01010001ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1000000036b0cc90c57f194d6368ad6d92e84662f22ecb299129acec2a7608d126947c203f920e660971519e7fe5638d8c044133e3c539453e6fe09b37e2680f67b5c37bdb63a932cfeeb767ba115202535915282a636f2cfda2e43c40bd6e831263389ae8e23a2d98dea147653129427c5a6ee070ef894a7b03a17cd118b38bdb7503d283d2c85db3465abb13413209191bcc3367dc9f27497359fcefec942457f87910a",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "3/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 5,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": {
+						"member_id": "c5b940ed3f65c391",
+						"req": 3,
+						"done": true
+					},
+					"ack_backup": null,
+					"nick": "Iskra",
+					"squad": 0
+				}
+			}
+		},
+		{
+			"id": "V13",
+			"desc": "Iskra : « Je suis là » sur le renfort n° 1 d'Orin",
+			"receiver_now": 1796000013,
+			"len": 200,
+			"hex": "01010001ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1000000046b0cc90dd7e5460f954c0c2adbbe6f59e19698d87570bcbdc3321a05b6f32cd425499e4f84646a83d5b4acf47c1c5bbb7d6d81ce343c8f7da113a450c978658f6fae5220862eb6598a7af14ef31c73ea8ccef11ea9f9c15b06b81ec971c4739703a00777cca024e0d3f906961089318a4cf8694270e9a4ec289d257063e1fd04b6cc886bbe8bc36d77bcd96e99c45cadda3e928b9683bee515acb470494b5d09",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "3/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 5,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": {
+						"member_id": "c5b940ed3f65c391",
+						"req": 1,
+						"done": true
+					},
+					"nick": "Iskra",
+					"squad": 0
+				}
+			}
+		},
+		{
+			"id": "V14",
+			"desc": "Chef : nom de l'orga « Slipper-Star » (brouillon 5)",
+			"receiver_now": 1796000014,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000046b0cc90eb32a003cd389d920f1ab2d04abfa66d4f0d35f4c4c35ce1deafe1a13fbe35953e12aab65d2147077b001b7fb5d0734e8ba9723bc718a0fb44e70bbfcf93affaed424d4cbdfead0610458d5b1cbef332808e9f356b9ef5478c6a3775ccba9b51864c81086a58bb80545d2fea879708286be45d8e96c227fca8089b736b1a63c3fb685341630ca9bb5026c78efb90b3409f90e55996ac8e84d988ef009",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "5/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 0,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Vortex",
+					"squad": 0,
+					"backup_ttl_min": 10,
+					"announce": {
+						"type": "orga",
+						"name": "Slipper-Star"
+					}
+				}
+			}
+		},
+		{
+			"id": "V15",
+			"desc": "Chef : escouade 2 = « Raid Phoenix-2 »",
+			"receiver_now": 1796000015,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000056b0cc90f6f152d61bac073ac9aec759b62551c16c949e3bb8bca08f64210a5c730cdd11fc96d1e7b9bb729e75871a15f32074f17a4c502c14c4beeb2d5e8fe650acd733ba4db248e89218bfcfc6619e8db7460b93bfe67523cbc450c4b8d9203f86ae1c6942a36a101cab487b56c078fb25810fab44c1f3e4fa007a92cd86b9b2d494d5dcd590b9e08493de0acd47126281c4d8e82c28c50c0bfdee31aaba303",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "5/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 0,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Vortex",
+					"squad": 0,
+					"backup_ttl_min": 10,
+					"announce": {
+						"type": "escouade",
+						"index": 2,
+						"label": {
+							"kind": "raid",
+							"name": "Phoenix-2"
+						}
+					}
+				}
+			}
+		},
+		{
+			"id": "V16",
+			"desc": "Chef : escouade 3 = escadron sans nom",
+			"receiver_now": 1796000016,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000066b0cc910dc748ab6b279f7a564369bea359b542e025388d615f4d8c901a61d8c7dc553114451e9635658476161f25db71bc75738761e8c0918d6ad79b9babd2d0cd74a296f2a80cde74e41c917894ab5624bfa716904562b53ece0a27b3233fa8c0e847f09d37ba646973a4b3198397645ac6b5750273343c4824bbb63532b86e24655e32e4584985e31e8cb105110301b95febf9a7045ee230331f8b3832203",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "5/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 0,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Vortex",
+					"squad": 0,
+					"backup_ttl_min": 10,
+					"announce": {
+						"type": "escouade",
+						"index": 3,
+						"label": {
+							"kind": "escadron",
+							"name": ""
+						}
+					}
+				}
+			}
+		},
+		{
+			"id": "V17",
+			"desc": "Chef : escouade 3 supprimée",
+			"receiver_now": 1796000017,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000076b0cc9115240d34a08e019b339ea5217fb62ebd5cf48b2455b7ad693f7f0bb3103ee67b9c94e3ff4f1f954d1f28e023aab538d9a3cdd24a8c6d2b198af7892a401ea9bf646b9586b65e96a3d1602b645d73517676a0722c4ddec38acc1d36d1f662db26a16cf8080fdd9c003cb6f9190ee89c72caed743a6f7f7125b972bfbe81ff3e231c436272cae7543727bf24543a6b8d375e23947e8fbc606461a162109",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "5/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 0,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Vortex",
+					"squad": 0,
+					"backup_ttl_min": 10,
+					"announce": {
+						"type": "escouade",
+						"index": 3,
+						"label": null
+					}
+				}
+			}
+		},
+		{
+			"id": "V18",
+			"desc": "Chef : range Orin dans l'escouade 2",
+			"receiver_now": 1796000018,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000086b0cc9123c335e50c11b8abe7574b7ac07b9ae49d51d4661080d8f83273da0844caf907917886b30dd96bda445b50264c8160f20e09a591e7c7873daf0ac758ff105baeb423ad4133b7dd736ce444b89eaac389798e173d1b4af7fd05aaaf1e4c43e62d455588268e79640c3164a8741080b486925d903bf198abaec98cca14628ced08e721cd6825a3ccb72cb45e3553bcd0438ed51f8343aa380a3ef19da03",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "5/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 0,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Vortex",
+					"squad": 0,
+					"backup_ttl_min": 10,
+					"announce": {
+						"type": "rangement",
+						"squad": 2,
+						"member_id": "c5b940ed3f65c391"
+					}
+				}
+			}
+		},
+		{
+			"id": "V19",
+			"desc": "Orin : dans l'escouade 2 (octet 1)",
+			"receiver_now": 1796000019,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000076b0cc9139d572e03e9da44c21bf8127e5cf17277bad875d206e66670558d0db7a25d9b0e16e8c7071b94a9cfbb94dedf2f74dfb03a7d33feaee5db46ae6b5dd916bf0a147c220a8078d185438f4ac66c6698c419fc369efcce844c0ec5e37fb3526b58e76f5d886ec6c3103c2112d1a4fc8b989c86dc6e69f68234f27faf94fd7305f3be07959c8bcd7bf2df286d3c3ece23a6aa1b8334f4b20ef42c465ebc09",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "4/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 4,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Orin",
+					"squad": 2
+				}
+			}
+		},
+		{
+			"id": "V08",
+			"desc": "Orin : 4 trames perdues → acceptée, « liaison instable » ; santé non partagée",
+			"receiver_now": 1796000020,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000000c6b0cc914561c86f7ebec505d96cb211ee9575fe3c70594471c223fb454fa98c594c15fa032dd9c2dd3006cb19510f04b7cd4852f8b62a7c17db47ead20424c6e1ee57d85d5bd41abd03e5dae5b464b8cb65cc24fa8129c0a6d6eeae5274f0d11ea6e3a31cf28d20b13d575685ae1f28b3253186055f3d06a36b46849b9909a9cbc1f91876a3b980f609cb1990b44b60be6f1d92117f2aeee3697f33711efc801",
+			"expect": {
+				"result": "accepte",
+				"gap": true,
+				"fields": {
+					"health": "non partagé",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": "non déclaré",
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Orin",
+					"squad": 0
+				}
+			}
+		},
+		{
+			"id": "I01",
+			"desc": "Taille 199",
+			"receiver_now": 1796000021,
+			"len": 199,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000000d6b0cc915d3fc716b34e751ecdb8fef92362946663243d93234c3e12344b6cb4a4fe6ae8a9b1ba2384ee77d6bd7aa38c6db054aa71879148f684a3194371bf07ccd427ab3d29e82fed49333c6237c2be0ee0fecdc23d2e9b5487035c36f132320910675d5b651914b47c2c8ef8f048de5daf4f8267b5aba0ac3fb71280d3428128a97dc3cd5c791c8c9242a8d8b692285566f93e80e0b147aa90a14dbfb3191",
+			"expect": {
+				"result": "ignore",
+				"step": 1,
+				"reason": "taille"
+			}
+		},
+		{
+			"id": "I02",
+			"desc": "Taille 204 : « altitude » (u32) ajoutée en fin",
+			"receiver_now": 1796000022,
+			"len": 204,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000000e6b0cc916271313a0ce44d727aa7de3fdf615faf604e918bdcfb1b3abad945fe0f549d897e3f80f2a348add9c07fca8ba29f2eae424028097fbedb3c20c9d48c6dde37bcf2b658b0312dfeb776d06afc9e0bbde2ead62e9b60a8e578618ac485f9684116d89480d6a50c00a071008630983df5f84c600bf5fb7a0e419c17b5953a44653621fbc95f1485963a282c213d528fe0ad3e813d300f69752f702471705000004e2",
+			"expect": {
+				"result": "ignore",
+				"step": 1,
+				"reason": "taille"
+			}
+		},
+		{
+			"id": "I03",
+			"desc": "Version 2 (signée)",
+			"receiver_now": 1796000023,
+			"len": 200,
+			"hex": "02010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000000f6b0cc917af153a408d0265653711c14531cea4a9d6fc2de714bbb739ca016c88ce59385e8cc0ab7bafd55a42b6ad2b99b3205bc90944486d9ace58fb4bf6f581171ce3e2e1386340bfe789c42fc09223fee4738c37ee2d817bf6b12a44e31275848c7d690be80a73b24edbcae62c8b955d2492a6face20ab80bf7c076a0dbf9bbbc47fd5fe2eac39977ca099275c3455d087a360bc8ee5f6266b1c85a0fe7a07",
+			"expect": {
+				"result": "ignore",
+				"step": 2,
+				"reason": "version ou type inconnu"
+			}
+		},
+		{
+			"id": "I04",
+			"desc": "Type 5 (inconnu, signé)",
+			"receiver_now": 1796000024,
+			"len": 200,
+			"hex": "01050001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000106b0cc918cf7e225bb5ec6f917c1465e9c1238ef77a782f5770bd31566f17bb077dbe70679906fd5c4f044f92ac3e557a1138910dc99b1c949393783c5276457386860c73a11792530efb76746db473b6cf967a311a70370c8be5a0e3247bbee3a5b848196d18fac62b191a181c9b6af68c9652d8e0e1708553f48f0baa869053d2e83aa691614cb39d07bb9090bd671d7d7a5b2ac2d6a5c924fca1d72f919905",
+			"expect": {
+				"result": "ignore",
+				"step": 2,
+				"reason": "version ou type inconnu"
+			}
+		},
+		{
+			"id": "I05",
+			"desc": "Horodatage 16 s dans le futur",
+			"receiver_now": 1796000009,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000116b0cc919d0924d585fd0694f31b80cf5a86bbbc86752ed01b23401ff999e691fc7f2cf0190d78c1149fb2b2ea26b16a364b78a00f4eefa1177c0ff4718fdaa07248008b32d2747a4184b5a329a2cffdd4c50ea45d100342137e1a6004d5cd9ae73cdc791479487a57192badd69e3e06f49c0833ffa6b1296d54995b9a84fab86094a52ccd90d1355f96303ace2784ca994b6ae684a7b09141ec76d0e30553101",
+			"expect": {
+				"result": "ignore",
+				"step": 3,
+				"reason": "horodatage hors ±15 s"
+			}
+		},
+		{
+			"id": "I06",
+			"desc": "Horodatage 16 s dans le passé",
+			"receiver_now": 1796000042,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000126b0cc91a7c11b431458f3d3b61125c45d930c516e63be1586b82501a503335606de89a0c772356d841d5e846b0df581a213d2992b159157544ef1be9e765000c54cdc5f1b42f4f18c8d7ca75d4abb0a0166f18fd30cade67e98226eca982670440ae5b535c13076550026f8856512e286540bff7d7395a900e0b3b5d9e647b871440119e15fb8a6197e0b52e1aaacef1249b69101f2e3e649247082878f88e04",
+			"expect": {
+				"result": "ignore",
+				"step": 3,
+				"reason": "horodatage hors ±15 s"
+			}
+		},
+		{
+			"id": "I07",
+			"desc": "Signature modifiée (1 bit)",
+			"receiver_now": 1796000027,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000136b0cc91bd34af3bb54915aaec6cca689863d37f53b4a0f0890be30d050953a6859eb5008ba35050a19e266deb39647469dcb717805c45752eaa4bdc97d0fcdd7a910a36dce1646d95bc908b1de443e2a814f28e34c49e42a39d613f30f8046f5ef60d1e6a0d0eed9c5314547b37a6a420624737535ca4ade295d48bc84065356fe8a89e7891323cb774b2a6913c661b53b2a3a19969726ee36784312fa211408",
+			"expect": {
+				"result": "ignore",
+				"step": 4,
+				"reason": "signature"
+			}
+		},
+		{
+			"id": "I08",
+			"desc": "sender_pub d'Iskra, signée par Orin (usurpation)",
+			"receiver_now": 1796000028,
+			"len": 200,
+			"hex": "01010001ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1000000146b0cc91c5390d61ece32c64c5d105479a45c968996a76b80d841aeabc67681d600c5ca3240f5659e6c99e11a35c3fc36b98454b997105c203629e42aa4d3e2e6d482ae51aba8fc3984a6b6b0be299f127a2d62add5da564581671eb20298ab3188c8dd7399e46f85f1ee1001bfb3a1a1afbe4df4a53d1e43f7f50653635bb260ae8ecb79a55108104e7f5cbff5dfcd79db8d3eec703c3c3247922a303058c502",
+			"expect": {
+				"result": "ignore",
+				"step": 4,
+				"reason": "signature"
+			}
+		},
+		{
+			"id": "I09",
+			"desc": "Rejeu exact de V06",
+			"receiver_now": 1796000007,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000036b0cc907db1686ffe9f6db72c4bed199fed26f52ce9cbf39b35cd15fb4d94d4fb318671d963f9c7da0c2673d8f271d5fe002eec03e9e989458c618f4d845b1dca1d32ef83ed8d68414330e65b1704a72132bef0a73143b9c1c207bf778f6cedfcbac4146337f14e3835290f4ca153af39ae9170d9ad93277583e36f87141169a62ab5cf77bfaf9109148b3ec86ecb70780ebf8466b89c547a7c89012f730b600",
+			"expect": {
+				"result": "ignore",
+				"step": 5,
+				"reason": "rejeu (seq)"
+			}
+		},
+		{
+			"id": "I10",
+			"desc": "seq 3 (inférieur au dernier vu), signée",
+			"receiver_now": 1796000029,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000036b0cc91dc9c50e701c116d2562994bae377581447838b2ad2219e473cab8ed0806ec871d9cffdff066688f0b326a52ddd0e6eae35139c54c96c65b15efd3bd171e40006a5486da1dbc2700fbf5266ddacb7a877996db79a6fc3d5145fb785951f2e4e222e98d73d70f45e11c90599eb9242a7cad3f7d17ef2d5292bed989dbde1110f769123568d936b15adfacd9bd089c6c3f6246ae49497235f01f9ec3e00e",
+			"expect": {
+				"result": "ignore",
+				"step": 5,
+				"reason": "rejeu (seq)"
+			}
+		},
+		{
+			"id": "I11",
+			"desc": "Époque 3 (inconnue)",
+			"receiver_now": 1796000030,
+			"len": 200,
+			"hex": "01010003ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000156b0cc91eca9c0bfbf9ed2d986a1f27e86fba67a1a405a40262d6826b90ebf834e72a4bbd5add382b938de909011c3a50bd07c4966d40046eb83dce12248e55f8be0f787a9d0798d097b1cdbdd0e746d3696cc75b563a9d56187b9b06d56b67f848ff73573d7711a2c3994a7f7aa4ec0873607c06fca1669314d7efb950b3ec976e4a243a143e222908fa53a6457853e08a58fa2ef31e311cd54f62ea82d9bb07",
+			"expect": {
+				"result": "ignore",
+				"step": 6,
+				"reason": "époque différente de la courante"
+			}
+		},
+		{
+			"id": "I12",
+			"desc": "Tag GCM modifié puis re-signé",
+			"receiver_now": 1796000031,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000166b0cc91f8696c113539d1de8063a1691759c68e30179ebef28aebf98ff8e968b9a673a2cf1ce1cb46ac9197cbd5a17fd04ca112c0407fe7334d8bee5a0463fcc2dd80946798beb63adce1af8c92e20b5e3f29297a2c3232ef6b0db373ae46e4c820cf3a6bd1df3428c6179f883382b227ea7b522b979452ac40785c6ef7835b0a55e1dde1f90824c47bea082824daf4312a175aa3c64c28eec587bff6a830100",
+			"expect": {
+				"result": "non_conforme",
+				"step": 7,
+				"reason": "déchiffrement"
+			}
+		},
+		{
+			"id": "I13",
+			"desc": "Chiffrée avec k_grp au lieu de k_s",
+			"receiver_now": 1796000032,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000176b0cc920e8010744673fe277b10eb8c2e41f26c7a9e37bfe6c1607c09118e2c3494a2cca864d18ba298d414b62d915425ca8cc892f6cc8cda183f28a2bbc1489036772ab61e82324f6fad328423474888a443fef0cde2556520e54c7d3b8cf57f15493fa6cd926420888274970f7811c03ddf4420dbbb4f43a7d6a6398c4eff06b449ac1fd5a5190e38ba72b5d78fd49b2363e62f770724f868d71e194c8520f",
+			"expect": {
+				"result": "non_conforme",
+				"step": 7,
+				"reason": "déchiffrement"
+			}
+		},
+		{
+			"id": "I14",
+			"desc": "health = 6",
+			"receiver_now": 1796000033,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000186b0cc92110b183c8e6e4e51d90a7339c26ce8a83a1e585a071527b9ece019741a8ce4d878458241640b9e7708b2495dd48919bc57836698c470a6b93bdf2c3260bfe882c58c68b1114868591b67e1f6c0d8c5e518fb4d0fde1d7bc57ea8026d238dc04db50f573afe3ba7fc2c8dd5eeeb5188100fd0608ea9ca8ab9ca0fb15ba4f8f13cbc731601055fd88533c35c3aa2bef405ea8611afbb5378ad262a39503",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "health hors énumération"
+			}
+		},
+		{
+			"id": "I15",
+			"desc": "health = 0xFE",
+			"receiver_now": 1796000034,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000196b0cc92270f833fb8cf4f8f383031fdb643218b9795243a1831c09ee9f08d27021549b45518df587b5d4358cff89bb66146682836936659a14560ca284bafdb3c44df985f9caf8a03feefeb92618de5c5b75fe6932f256c895753b2b5ab209f96009cec19864303df72ffeb7572ff0561e7e5b1ca103ad2aa3fca91e2ffb72abcab9ca6a1a1d80b1cf18753ce08a8cb90a4bfe93df2e6a95bc268597b6175407",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "health hors énumération"
+			}
+		},
+		{
+			"id": "I16",
+			"desc": "locomotion = 4",
+			"receiver_now": 1796000035,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000001a6b0cc923c363163fee24a279d39297e29e8c194a660666af5097953662f530b37d870fcee893e305048ee0eb7ed1d043923c31e5c5b921b0ae915e1cd4a9b3e6b4b9ec23c9f1c106f5457d77ae5992c756dc3b346bf0e2a363cf917bcf20530335bcd23ff9913753ca60e134805bf8ea15f8a9a3cb003c89fef5fa4d948fdd9bc7fbd016cdb9849f12e86bccdb3debfd553bf2e9de722240cfcb9297ba3bdc06",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "locomotion hors énumération"
+			}
+		},
+		{
+			"id": "I17",
+			"desc": "Octet 3 non nul (« coque » réintroduite)",
+			"receiver_now": 1796000036,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000001b6b0cc924d2c3618c6e1949460ef6cb3484d23a2db44df7dc1cb3b2cfc3f4a0acb25fa4572382179c0970c1f4ecb6b6f80d888a5d493bbfc8df79981de77b66259cfccfacb88ab046425e0e296a0bc9f0bbdba6ad7f52259c79a0f89294627d046094d89f514889688e07dcb52921fc8db07fe418735313135c46d4dd887878056cb68b7b654337ef1ee748b4aa88bc0b5f816fe5f6f6bea9542f17c81dea450a",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "octet réservé 3 non nul (ancienne coque)"
+			}
+		},
+		{
+			"id": "I18",
+			"desc": "role = 12",
+			"receiver_now": 1796000037,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000001c6b0cc9253ad7fccf592fc2691bdc8eae8c29865952f1c3865ec20969b81a97bb8f3dbddfcd1df2c07c54ec68f05c182bc35cd43208388f1a2f78b1a07511251e5bab7c3ed0a0e324efbc6ed49234a159922fcfa570ff1440612678d35afd2eb6ac2e86b79d0d936cc8e87238afaf0117894e428db1f7c945654664949421080dfeef3ef6997a3e99a78175356fab6da63a859fdbe9b9f11042bbe029c64c4506",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "role hors énumération"
+			}
+		},
+		{
+			"id": "I19",
+			"desc": "presence = 2",
+			"receiver_now": 1796000038,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000001d6b0cc9268fdc02177cc36f8fbadfd3ee2624f96c858c2ca2d9e1e3f2104b31cf8de762de31385bb3fd33f42c8e212f8d0fef767dcb59ba9d8324244bd177ea2a46b26268b30e980adbc28d810f8afd2eaa8cb336bea5d883abe6011bfeec1291f3bde4b5c4626645115b72f1f698e58137701ffe89860dd8d8e8210c04cc767989905a04fca97e7bdc286db214a5ca9bf834204ab1164c9f614a1007a23a8002",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "presence hors énumération"
+			}
+		},
+		{
+			"id": "I20",
+			"desc": "Pause avec la santé partagée (3/5)",
+			"receiver_now": 1796000039,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000001e6b0cc927663e1336d486ea40c8eec845aea07634e987f9060af2f41ee563019e31716f531b949057645b93452515d546bace7555edf779aae4fe685fbe3a62ed7e2c410ef8e5fef15f6085b0850858196a1369bdacc589b8022e9ec2d13088f4b2ebc66b5aaebfedf8bd0ae8487126eb928231a6076a4f08b8ecd35d7db998b43d967436789d1b1a876274e5cc08134a28768fe8f8cce7692fb109818ac5e801",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "pause avec des vitaux partagés"
+			}
+		},
+		{
+			"id": "I21",
+			"desc": "flags bit 5 (« misl » dans un bit libre)",
+			"receiver_now": 1796000040,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000001f6b0cc928abcafe67f7aad1edf61a0b8773e1904c8f389d0c687251486582a85d285c88fac8022a228e61ed4c6967a4270d5efc1f8dffc7baf5b2948e4d040d53319262e0fa5644dfa2bf7d4de933caa18b8605408e46b53c2394fdfd0042707fbf5fd69296d19d4cf1a861a650e3ec78b184a2bcc6f0972168840a357fa8a9a6bb971ee2ed221752370c7ace4551fe6056b39108dead847d3f7f4061a7ce3705",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "flags : bit réservé à 1"
+			}
+		},
+		{
+			"id": "I38",
+			"desc": "bit3 (« Soigné ») sans réponse au médecin",
+			"receiver_now": 1796000041,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000206b0cc929dc35098a2ddc1a994193de751c50f60ed6cc641a3a1edb0199610ffa8e7b893dfcdfda2553df51118bbf54de1b8c146f32a557c41a9bfed2fe4bcb3e38bcb9376f0506a1c00bdfd99741c7a55c13daeceec0e347f05d140e6da52ad558d776eb1ef898e3aa5c055c515c8a89a0ef724e7dacb9e21fcacef9fc2684f3a1fe86fb330ec97368ff8b3ed2cdd338ddb660cd1bbfda8beacc96f6a73bf30f",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "bit3 (soigné) sans réponse au médecin"
+			}
+		},
+		{
+			"id": "I39",
+			"desc": "bit4 (« Je suis là ») sans réponse au renfort",
+			"receiver_now": 1796000042,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000216b0cc92a671798f2d9b829005a30c43c8378de4ffca2a3f4b228af5a42ae80dab66bbeeb2ac43d6a2f318009c78b21a5cabae554bd1a918fa2403c14dfccb9ffac6c32fda26666af0538784717af66630e2f116b11e433711731ecf507aab7ddfa8583ab604afd6779276ee0262d4486018c7cfeddc8b3af4bfeb5dead134d6b3d9003ce050ae5d69f07db0b30c135b8dd90e21de4ca33dc7589ba22a8ea8009",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "bit4 (je suis là) sans réponse au renfort"
+			}
+		},
+		{
+			"id": "I40",
+			"desc": "Annonce (nom d'orga) dans la trame d'un membre",
+			"receiver_now": 1796000043,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000226b0cc92be94e6a1ef2f4aeb9294713b76913811f08a54cd107b8dededa2c2123296b56088d864a537d7c5eb6a6971ce61e7a60eb9ecc052942d961e6cba0495dd29c5c20ea266bbaf4341a6fcdee2c0457717c817c56636327baba484e54b90ede05d45897998eb8c0aca3bf47691d019838da9048e16d90f8f7bc2c9c1cef78f02c0852db5d2e145eadfe873eb2696934928b671a0fc531f1ce85424be83c01",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "annonce hors des trames du chef"
+			}
+		},
+		{
+			"id": "I41",
+			"desc": "Chef : ann_type = 4",
+			"receiver_now": 1796000044,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000096b0cc92cd64be06892e9ea2d28cc910ab562b198d059261b75844d1b58fbf90e4b7289c283a4c514b9d19212cf16a5bbb07e0b9b60df48a308b93c0c9ee7398fcc3def9739e6d9e1d5caa01e2b68d0ac562741223f8cfaf4e064183b218e717e309be8b88e143f1f0809d6a09d2cb0eb46962a97d3b715e8184e163bc55d0bd82d2eaec59a11fe9003c11dbc581c53fabe5ccd157df32281a3d342683a9d6906",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "ann_type hors énumération"
+			}
+		},
+		{
+			"id": "I42",
+			"desc": "Chef : nom d'orga « <b>x</b> »",
+			"receiver_now": 1796000045,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c0000000a6b0cc92d6b033b8a5960e4613cd567937c754095497c9dfe065fde2b8cebc64113228ded41886bcb864c4447c5f9c54f94d32c0fcc2af1e3999f9c31fc3d7a3e53f704bf3b9e2297df0304412b3d057f7038d38a8d4c4c596284a5a7c03cc443f713a2e79c5b6ac4f28cb34a8b0b07395cb20df781c6d404c859ae747d2bde06fcd1db67eeac0a7f57e68b3b5814eaf6ad2544c25b8bd62c3bd262a35eb9990f",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "nom hors alphabet"
+			}
+		},
+		{
+			"id": "I43",
+			"desc": "Chef : nom d'orga de 13 caractères",
+			"receiver_now": 1796000046,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c0000000b6b0cc92e17aa9884d7d2d7afc520ee7b1890669464cdc9f020a94621bd30845f3da7846d193642a7a93a247afb7d04f0d62577779ea6002a3371679021498fdec35ec9229de5d61e8a459c9e2c6ddfb9a0239690eb8a93df1e8959aa37c43dc4f64241e038933516c05c558489766e1591330ef0447174585999ad8cbdb4c517d96f3cddf8550236c5ba13d2cbc004e1591f44bc9587ed2a2b3cca028fabe909",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "longueur de nom hors bornes"
+			}
+		},
+		{
+			"id": "I44",
+			"desc": "Chef : nom d'orga vide",
+			"receiver_now": 1796000047,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c0000000c6b0cc92f61b1ae5a350947686b18f66aa42de0daa2eb323f8a4a22dbb68abd90ca19d9e3f90719f6150aa68cdc74c832c3a3733fcd77593ca3fcfa7ae7351d980878919a70dbeb4dca2e9b44b25e7b971850bc3308a5eb0dd0f8985c9bc910b190559b0fcad01e18bce5e358d675aca7c1ebf1f731c7c1cbfb30133d286040105864826ae79cdc00c039530be16711e48d47a410c182a283afcd3108cedb130f",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "longueur de nom hors bornes"
+			}
+		},
+		{
+			"id": "I45",
+			"desc": "Chef : octet 63 non nul après le nom d'orga",
+			"receiver_now": 1796000048,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c0000000d6b0cc930da6f5bb00a6bfb4119918ebffaa2b7680d75a5dd057b17fedb80935da28458611a51ccc590d6a355d5cefa968cb50bb4fbb41041d26bb54d62819d8d286c9b370eb358ed68e3bcdd1cc057afd3687d484d91c93a840c933906b667deb34cd20ced9bc61bb6ad9b2da5156b0c1342e8e85c1ff803989185f5348d9dc3dc39ba9b36fda6fc54fd84523e9950e8a4cef95e5de85dbc1c03e8f0c5a52f0a",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "octets après le nom non nuls"
+			}
+		},
+		{
+			"id": "I46",
+			"desc": "Chef : escouade n° 7",
+			"receiver_now": 1796000049,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c0000000e6b0cc931af77c95ef6c34a86b7041eb27de0c9cdaf37a12273155f27f5ad656da7a1cbadbdd6181823fe2bfb9bafa307cda45cb3689eccee6a005b1eda30bc260e438d627ce6ad4c0cad149112b42f7375b4187bed031c495d3fe42024df83539d34b33bdfe0973702cd2190b01143fe489a11d0d4dd48250ada39134619ed63ca53776bf500df8ada2c417a251a43d79f033785c39bc1ddffb9901706b9cc02",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "numéro d'escouade hors bornes"
+			}
+		},
+		{
+			"id": "I47",
+			"desc": "Chef : escouade de type 4",
+			"receiver_now": 1796000050,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c0000000f6b0cc93277fe88c71bd0b7915e01cec8d9ef3b0022bdc66c282b3f2e9de6e891686e3b303107ef96700ac18cb2c6a9d76ce8cb2f4850e2535e298b4bc2a9efcc15117f7f0516d91d8b2776abaa8b419ca9386cabf32020eb2164c0f4ab12b3f8ddfb106a3b6b632ca98ba5990508f5a1ccac5bbb50c0b0edc3c40ba8a0209466c951600e44e5870039bab38e014fd03aee97013dd5a152d2f89edafa6fb21c05",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "type d'escouade hors énumération"
+			}
+		},
+		{
+			"id": "I48",
+			"desc": "Chef : escouade supprimée avec un nom",
+			"receiver_now": 1796000051,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000106b0cc933bafa61df4fc2f7f5ea013b4013f5dbdd0e57d0a1962340b1a24cfdab0f94790744c0de66ba6a3efac51b320567ba51323bbb318f76a2e19db842510074d4b54cc3284e40f3d0c83fd7bf84e730ec08205d0caa4c30cc05d243067229e3a009d4f597bbbbea403fcf6980138b67c432b4146af5d8d234e01db5b14b5e3f626f148101839d0a407634e9d3f35a253534715281bd975009b627a8e55802",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "escouade supprimée avec un nom"
+			}
+		},
+		{
+			"id": "I49",
+			"desc": "Chef : rangement dans l'escouade 7",
+			"receiver_now": 1796000052,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000116b0cc934f1d1699d0310d6f15e267b111dc5bd8d15b9d3e230e4888e2464d5af9911e3e7cf841e1005f850799ac537e6f39cea94af5dc6582b46c89c7048143a4d111107b2dcac37ec4f7cf357dce2f4e9caa667743d90048fbd507cb41de823dffef543c8fbda6331e66ea703c91590cde5594c20d03ed499ed628ea75c493f2cbd4299956a1ffefc7a9b6d55b6e86adfcc0674a39dd90c1bd194a82b4c9b0e",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "rangement : escouade hors bornes"
+			}
+		},
+		{
+			"id": "I50",
+			"desc": "Chef : rangement sans membre",
+			"receiver_now": 1796000053,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000126b0cc935e306bb0497d694487c865b6986a3bde6a1663ce793702ade87e473019fbba29f63ce9dd5d51e7e9527b0f7908f1ee67eea765123680a6b8fed1050cbc3de0e5e31fc04396687ed5648e1397c460ca663f17b35ed8416531cac9cd6e9361d2f08dceefd7c077ac61c9a45128bad04e30c10b2fc8360662e1275c5793e4c22826ef339bc44bf53fdc1377cf17371cbb0ae557ea0b2c1f55d4f0432ed02",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "rangement sans membre"
+			}
+		},
+		{
+			"id": "I51",
+			"desc": "Orin : escouade 7 (octet 1)",
+			"receiver_now": 1796000054,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000236b0cc936a85873c3db3e60954edc2c9ae381a9adc7ef06de3db68bb43da6da468b981e2c5bd1519afb1f92e856ed34fd2b14d62523336c4dfb55d0e01a0b3ac1a1b2245f8dfe7a8f42480b35349817debc78e1843d6c01a0e4696e3825053ec90fa66c94a195b1f26177b442316bded36a10de01c8e61c2bc9f6af0339d30c293ba71857735c819d523ceae7a696be9ac1c320f81735eb3c04c115a569dae405",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "squad hors bornes"
+			}
+		},
+		{
+			"id": "I22",
+			"desc": "rf_ttl = 10 envoyé par un membre (réservé au chef)",
+			"receiver_now": 1796000055,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000246b0cc9375d049353604dc8c2d399b44809b5334492acff5ff6b4d17499f620d1649e032551cb207d33b7a642e70ef60a1fd37b71871b29f2c971d1bc9c3961cff1021aadb9ee77d4ca7384f60f8812b2278eb4f95182a8cc96a1e19f2aa26c0cc14cac957331ef33072449658c09734f4f6cf6b918fffc18c4f2af5b2934dc73fb529b2a63bb01a066a5facead458c42a235182431f98268b4b1ae1350558f03",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "rf_ttl non nul hors du chef"
+			}
+		},
+		{
+			"id": "I36",
+			"desc": "Au sol avec la santé à 1/5 (au sol = santé 0)",
+			"receiver_now": 1796000056,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000256b0cc938fba8c3aa00a4671a2e4d7267cb2f174d648bb456323820af36371d8b4cc4e2a04d6be000126e3146fb740e32c584f2027ac182da76828385b217c9577d77832627f7f4e86fc19b8cfe1b9d6c5031defab65141a665f34152c4e1a1dfdf73e5109f46653a00e52465d30ba3403d1ef4b3905387a5c2cbd0cf5997852d78a88625832589b14fbbdf7a4587cdf5b8c4e063e50941dd92886456bba3b10a",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "au sol avec une santé non nulle"
+			}
+		},
+		{
+			"id": "I37",
+			"desc": "Pause avec la posture « à pied »",
+			"receiver_now": 1796000057,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000266b0cc93991a33fdfcd5204f407080399653380123829c996aeea1c6488b20a95847c058439bbc9fd83b8b9b68b67bb5d232e68b0faaef630575c85428b42b78a128554a1a22d0b6f2e9885b000033caf2cf459a9dd1f4bc7be4f5509e0e4592ce16c6014a035795e0a8e3d59d61255f2460a41b90c66c26a4d884805be0793f9147fe25f7d3b578369ba19dbc7e313a698c3a9f8cbf38cf421f0fb061b39200d",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "pause avec des vitaux partagés"
+			}
+		},
+		{
+			"id": "I33",
+			"desc": "Octet 1 = 0x20 (« température » à la place de l'escouade)",
+			"receiver_now": 1796000058,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000276b0cc93a7f94327a2094d76ad2addac11ec01f5dbf55ce56665d36a03557971ab6c9c47d2b569be9446f55215e9ff05fa8cd320f8fda53047c852f6f608b792f88353bb3a7515ca48e6dcc4ffd42ae1994a03dfd780d6d318fed5ca9b2d72ebdaf5717a88fc2ad7d9e5b73c33abc38d99a4d3c5c382068c2c4963b902c930eb57a65f630138f0ccba1a0a0e199276b65b2b4ee208997934dc156ea6207a09f02",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "squad hors bornes"
+			}
+		},
+		{
+			"id": "I34",
+			"desc": "Chef : rf_ttl = 0",
+			"receiver_now": 1796000059,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000136b0cc93b57acdd49952e68a412212c342b2f3bac250812806a4b0033419fd51768a0c63a34a9c699a25673d864ba7a4862213d1e260b0801abb523aef18482e3ecf431bb33b4b312647d9c00f56bd3e49ab4989bf94b3498511dcd4dcea487f4dd150575165dd4c3e77d9b03c3b61dd99b1d821a00154b5ff9b0ca58d6659780e22f02867a35b6c627b01a1572a7bc2cf33bd0f69ab74a15323a13cb3bdb0b09",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "rf_ttl du chef hors 1..60"
+			}
+		},
+		{
+			"id": "I35",
+			"desc": "Chef : rf_ttl = 61",
+			"receiver_now": 1796000060,
+			"len": 200,
+			"hex": "010100018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000146b0cc93cc71fb6310295df43b42790eed112b8c0bd218616c92ff42a67777128e24649987c451c3838ef48cf7f72b0cafdb600465664967c8b2e2cb94442cc92e8f6546145c92d1b82f8a5a21f043b902df01838afec3d2a9cc2e1e40b4ef40aaf288cecb8edff38549c426b3d1cd1b7707a42ac70af994637e6289a3e4a1bb7e0201fcf3063b2f804065e4f610258c56e46907c7330eb4c36b856dde74cb408",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "rf_ttl du chef hors 1..60"
+			}
+		},
+		{
+			"id": "I23",
+			"desc": "bit0 avec med_req_id = 0",
+			"receiver_now": 1796000061,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000286b0cc93d43f51a092719ce1fab0f1e874a59e412a13ab6369ee9b264c5bd49006c55799543b1a74e79fea64d781478422dc192e7e8b7de0c2e7c940460bda4346e87bb4cef2b846c255a233ca4b50d3e58085d76820cde53902978e5db1e6cadb75260e8e6b13d606fae2ae319b9b53d6627f25d0154c64c85f04ac5a98194cd03bf7c0e4aefcccbc13461f10781f37f889de7afdfedec8a5940953d41778d03",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "bit0 et med_req_id incohérents"
+			}
+		},
+		{
+			"id": "I24",
+			"desc": "med_req_id = 5 sans bit0",
+			"receiver_now": 1796000062,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000296b0cc93e1a8ea420c5dc7c79cc0439d2cac77837ddf6bc87becba1d9c889904b2c3515617e20bb2ca6cd945ceea8251477d197f61368f460ab66e35498c6c88fde1e360a9dec7f534f891fdc204e501aa3d3b7fad6c71c9e37630746bdc08f7c806303b74e28404c28bb657f48e3cd8ff80ca0f574a097d6424edf4696529082962a762123dfa76af9467fece45b3eded336fddaa73ead8021b44acc08ad2209",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "bit0 et med_req_id incohérents"
+			}
+		},
+		{
+			"id": "I25",
+			"desc": "ack_med : cible sans numéro",
+			"receiver_now": 1796000063,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000002a6b0cc93f756ab0939d617dc489ad9a2a899e0e0e75eaadb095f7ac141b67021ab98ed9889201ac9219875ee1c6409befb03a71646201605b84a0b2b1463eed822caeea575b2b203744b4d5c681576507c08b0b9a4072c637c3342c1e8f119c57c966fef0aceeec30078286aa67b34c1e00a435a74a89a918ba730a4075a58c1d7d39a97f6ce95f40fc067c936cc6db9cc1ee374b67292320c6c3116528325f0d",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "réponse incohérente (cible et numéro)"
+			}
+		},
+		{
+			"id": "I26",
+			"desc": "Pseudo « <img> »",
+			"receiver_now": 1796000064,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000002b6b0cc9407be9e9460a51531ffc1caf1ff0c8a4683f7d581055589230b5cec1c83787972509645f11a7b660eb9a543c105b87ef97a2413739624027f31985c34482f649c1a4eea12da01bb1c996690728c71b596d9dd5173ea0a5262c4aa53f718f23c2700989769a2b91296f383f5a5325fc794112362294ee0a4010876d99b0c489d24fb13614ae5c311644c77cbd9b6c3da82d794fa296e50283f1f06b620e",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "pseudo hors alphabet"
+			}
+		},
+		{
+			"id": "I27",
+			"desc": "nick_len = 0",
+			"receiver_now": 1796000065,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000002c6b0cc941daff75f3dfe0e52e3a69a064c41ea85d2e2a3b4f6848f0a2b24240cc719b496eed8d9da145b3884cd2887d5177b38fd95652ea78772d30e1ca52513f760e460bad89f7d24eb37a03b17ac60ee2c86f69d3103e4cbccb16389b2dee3ec4320bfdb0e45e04dafafc74f4015e65a62562cd1b76de3a0808279ee616afcd86c322071491f06c2a28ec77a8815faecc8511e4cae9a4d08c0856d502c27b05",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "nick_len hors bornes"
+			}
+		},
+		{
+			"id": "I28",
+			"desc": "nick_len = 17",
+			"receiver_now": 1796000066,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000002d6b0cc942a1842e438e43e98aaa8ab8f6eab8a1af5f5bd29182639a2e24e386e9f1bfc9ff5d50bd09da6d1df377b7b8ebf788cf3473532d5013f23d0e8cd226448468b412d279502ed4c1da8a7211be36c916fafd87477b534af1eea5d2878b0fdd2b832a251a4bf166ef89dd2f8ecb6b8c4c82f4bdb12b0942b7cdd2561e5648a781b2ef324bc8bd62e7f9a4b778537e5e2b35bf2843deb2d953beb10308ae04",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "nick_len hors bornes"
+			}
+		},
+		{
+			"id": "I29",
+			"desc": "Octets après le pseudo (« uec_balance » caché)",
+			"receiver_now": 1796000067,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000002e6b0cc9433178d053eadc2b728b884414213c3d505a547e4ee8f79bd2f3f6c90615f3ec821140fbdf0791770fadb6d46815aa790c3be4cd11b3480fcd74707f8a6652300aec58590c0239fa44784a40e35645f6fcf46e6e0d0ac109e2c9103eacc48eb325054500a015363ca44d2be4c2a74427c4b33adec3969654c8f7c65a2b82b6d3af912ca140b9502d47ea215868e55e84d9faff4bb7abf20e5d9a08f107",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "octets après le pseudo non nuls"
+			}
+		},
+		{
+			"id": "I30",
+			"desc": "Bourrage : octet 63 = 0x01 (« altitude »)",
+			"receiver_now": 1796000068,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c0000002f6b0cc944639c218f589250ae378c1b3ae9ec14d4143d3fb83f4d0cebb508f80581d52c1b1c1ace3e91ffa5e9c1dbe6a273984a513221989695db21bf8611149df979ea002c335b326f850efc6840cf3a6487f763c4c45225174662c6262c0170ddb3d786ae982b24d33957369d02a94beeac3a0c95d8e3142c26a6df49c603e2698a63e885bd699a20af75846363874b857eed35ac4884f2558e6281a5449c0a",
+			"expect": {
+				"result": "non_conforme",
+				"step": 8,
+				"reason": "annonce hors des trames du chef"
+			}
+		},
+		{
+			"id": "I31",
+			"desc": "Ordre au relais (type 2) reçu par un membre",
+			"receiver_now": 1796000069,
+			"len": 200,
+			"hex": "010200008a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000156b0cc94501ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005e0d8654ba6302f266aa8df0d165b88e4132517d02c8b1d301af82056d8644b9779cd7ec4f1ac8d09a478931c5ec91cef93794d21aeb0688399821904c1e6309",
+			"expect": {
+				"result": "ignore",
+				"step": 2,
+				"reason": "type non destiné à un membre"
+			}
+		},
+		{
+			"id": "I32",
+			"desc": "Présentation (type 4) reçue par un membre",
+			"receiver_now": 1796000070,
+			"len": 200,
+			"hex": "010400006e7a1cdd29b0b78fd13af4c5598feff4ef2a97166e3ca6f2e4fbfccd80505bf1000000016b0cc946bce059bf5b2ab7a91f3e863acf0c84d3ebbe04ca8490094b052b5b15afab174375d0e0202a340ca79a837c05d5a6f17e2270bf0edf0a56528fce19e600e97150e7222de4194b3cfd6c1350f1977028181b4a481a55092e72599e679c99d55f2b260f7a32bec912efadb52baad9c8f24e309168b51e2f0d8d716ea5f35c1dd43074a87032c7220872d548bcf4bcd1c1c748f60887021f76b2df638303",
+			"expect": {
+				"result": "ignore",
+				"step": 2,
+				"reason": "type non destiné à un membre"
+			}
+		},
+		{
+			"id": "K02",
+			"desc": "Remise de clé destinée à Iskra",
+			"receiver_now": 1796000071,
+			"len": 200,
+			"hex": "010300028a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000166b0cc947ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d16f4d7b275278753a36f69363dd8c9deb33988eb8a21feaa1ff27259104ce2e0e74f454bcedb81d75fc01cac3781e52751a6f5aa13cbfeecd28f864bcf761c39fb235e65c7e02e0a88c8b4785339b4f276e5657d5f7e4ffbbb18069aec97adacc7f91b138554701af1a145336b4c6de6491c9200816a1854df3fd3c02",
+			"expect": {
+				"result": "ignore",
+				"step": "K",
+				"reason": "remise destinée à un autre"
+			}
+		},
+		{
+			"id": "K03",
+			"desc": "Remise de clé signée par Orin (non-chef)",
+			"receiver_now": 1796000072,
+			"len": 200,
+			"hex": "01030002ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000306b0cc9488139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b3949c506cf8c251ced77a4b58d2bbc32aa34055bd60b4bfb5dbc0bdce58ee1e3bd95bcba0c95a0676b2908ab2868954a28c0c3d7059234b59077c653bac10cc295cb3d465962b734dc8b19bd17c26c40e30a538a29603a791aa658a47e6dc45ce8b4987a447e7c74354341014f97ff0d0eb35c23a70a21ee7cf5f5b860c",
+			"expect": {
+				"result": "ignore",
+				"step": 4,
+				"reason": "remise de clé non signée par le chef"
+			}
+		},
+		{
+			"id": "K04",
+			"desc": "Remise de clé pour l'époque 1 (déjà passée)",
+			"receiver_now": 1796000073,
+			"len": 200,
+			"hex": "010300018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000176b0cc9498139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394ff4d67f21e92eb43da5ce834adb4e686967a3a7533246a4d428501b5cb19032369897eac7787ce8082ea3261dfde98e4a19914d7f3e1fec4bfac0cf5086f22108a4740914a01a24df5a18ce4b32fa74c77dad5244f564a6a51db107ab4a14493f11aeee7aece5be4c7c4d5333ef9f5efd0266cddc56838415a3ffe08",
+			"expect": {
+				"result": "ignore",
+				"step": "K",
+				"reason": "époque déjà passée"
+			}
+		},
+		{
+			"id": "K05",
+			"desc": "Remise de clé au tag modifié, re-signée",
+			"receiver_now": 1796000074,
+			"len": 200,
+			"hex": "010300028a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000186b0cc94a8139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b3943f1aaecc347b92dc43bff969de243c94f8815a7d70f8b7e490cd37b86b28f6840f864c12a4d66a62a48dfa5866e11cc1a9f958313a9078ab9e49323b0991bade59a781fc92853ab24ea3aa42747661e774c10f0c3e47cd264a0d2e186449ac8fea83fc840ce23b154b1cf1d2d70f7a8c317c461ae6831ea2fd99a407",
+			"expect": {
+				"result": "ignore",
+				"step": "K",
+				"reason": "déchiffrement (chef non conforme)"
+			}
+		},
+		{
+			"id": "K06",
+			"desc": "Chef → Talia : nouvelle clé (époque 2), après l'exclusion d'Iskra",
+			"receiver_now": 1796000075,
+			"len": 200,
+			"hex": "010300028a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000000196b0cc94b8139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b39418077485b40f72a896f288569db40afba0aa0c170109e14b49a0a2d1093c41de45c42b39cfe92116d3275d79bdeb1c7910c388b4b0f5e53f939d78ef76c134c0fbaa0ea051ef3ad029cfe989a91b8aa6c7789166deffa24fcde3160e168c56fbd405ac46d8ca9a9c297621667ff3de8be5dde22a9d561e8a9a7ee704",
+			"expect": {
+				"result": "clé installée",
+				"epoch": 2
+			}
+		},
+		{
+			"id": "X01",
+			"desc": "Chef : état, époque 2",
+			"receiver_now": 1796000076,
+			"len": 200,
+			"hex": "010100028a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c0000001a6b0cc94cae2c08fcb6acede7c199d1a82cdbcb7a16560d5b86f19fe9b9b4d81139cd797246c1833adbc549bb1da6cd2372ef4e938814185aa524ec5c264fb49a773a511a8e130cbd0f22e391e8c6906414e6406a0c8d35299e4901e57afb87b893573366de0b608e8bed61c9b155a3690b6f4365ef0ce0264d394a914dd69485f3891dfe82866c6ef438b2bb0e4296d82fd2ec2c9a3b7b8145753912a5cd7004",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "5/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 0,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Vortex",
+					"squad": 0,
+					"backup_ttl_min": 10,
+					"announce": null
+				}
+			}
+		},
+		{
+			"id": "X02",
+			"desc": "Iskra (exclue) : état avec l'ancienne clé (époque 1)",
+			"receiver_now": 1796000077,
+			"len": 200,
+			"hex": "01010001ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1000000056b0cc94d8b6f77a4dbc1ab1e150aa7356232b9f7d2b31427edb85f23dd38e890bb295d46d4c7664926cc5e5423673337619129110357abc1a996a3aa822724cfb1f905ec06615762a9867920b3da3d709c7495380f421f02d18135c00cfd61d41628b66b913bcd63112b4a8cc51e3b3e6804b611cb6436b8e02c6453b61e0b2d66cbff529132f622c8c2fc6b15699bd8d9d46436056fe96ad3da5d19ee873c0a",
+			"expect": {
+				"result": "ignore",
+				"step": 6,
+				"reason": "époque différente de la courante"
+			}
+		},
+		{
+			"id": "X03",
+			"desc": "Iskra (exclue) : annonce l'époque 2 sans en avoir la clé",
+			"receiver_now": 1796000078,
+			"len": 200,
+			"hex": "01010002ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1000000066b0cc94e8451815af9468ea6f1c58c88da3a75bc663d7b319ebdb927f6514820cc63afda0dc7cb5eccd7f98455a50329b6c6976e463fa32882d6b337b81a060faf6b0b5e51b901b16bf676febd482d067787450f46a9bce8f88cc1dfd9af513b89e542209c39f0278d706eee00299d87347776882de657d69b99d427b41473f8d40d70420be681906845e2999fba495c0d1c3b61e740a55d9c43a367a6aa3106",
+			"expect": {
+				"result": "non_conforme",
+				"step": 7,
+				"reason": "déchiffrement"
+			}
+		},
+		{
+			"id": "X04",
+			"desc": "Orin : pas encore basculé (époque 1)",
+			"receiver_now": 1796000079,
+			"len": 200,
+			"hex": "01010001ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000316b0cc94f61c451393268eb614793e5b9b2f56f7015d37c95f0cfb28183b13ee99398cb977741a61c3c058485687447d446d22df102604fd4577b6331212092f0213cdc9c24aebe1d54aadb3f72fd5a1a985be0f56a36e0b18e2bcd054fa287767f91fc7b6a9cba61d87e791c3c2a1cf1e478efe7f3451d16b9ccb7943d24cc05d02780340a9c77e597c9662033f48c05a3ff008a88ec294ca8726d71e4d05b06",
+			"expect": {
+				"result": "ignore",
+				"step": 6,
+				"reason": "époque différente de la courante"
+			}
+		},
+		{
+			"id": "X05",
+			"desc": "Orin : basculé (époque 2)",
+			"receiver_now": 1796000080,
+			"len": 200,
+			"hex": "01010002ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000326b0cc950d57297085c5f0d740f7921713ebb43174b65447dc760770cb374652abf42211f075e99e75c4c17c8c68f7488ae30ab7b97839a34e96d129083607643e5df00d05731284230491f0af37bc6d45a5187effc7fa56795b5ad386b601c1ef418bc45297df48d3217e6d3a90ea271c787437e6cd4ff62775e5731cfbcd90dd49c4ebaa2336a10e2c46af51f317218519cc4613effd14578f87a7cff859805",
+			"expect": {
+				"result": "accepte",
+				"gap": false,
+				"fields": {
+					"health": "4/5",
+					"locomotion": "assis",
+					"presence": "actif",
+					"role": 4,
+					"medic_request": null,
+					"backup_request": null,
+					"overlay_ok": false,
+					"ack_medic": null,
+					"ack_backup": null,
+					"nick": "Orin",
+					"squad": 0
+				}
+			}
+		}
+	],
+	"chef_hellos": [
+		{
+			"id": "H01",
+			"desc": "Talia : présentation valide",
+			"receiver_now": 1796000081,
+			"len": 200,
+			"hex": "010400008139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394000000016b0cc951052a50773ac8d91773f2dc9662e12f0defe915e415b8a1c8e20a5a3d6ab2b843b492f6d3b8d3d16ab8af9d47c1fb61b7e49d2be299122513dbcf9eed06ac2e5311383295c0bf7824c060a08ca88b56878c937477e8edbe2f8021af4861fa8150cf951c6e4d5f20f3b146174f21abba33a1c2ab9da3133e7f4e729155041f835cee22feb80bd0e4c5f6cfb9aa59554750faeb436e4338ad7e511ebf09",
+			"expect": {
+				"result": "accepte",
+				"fields": {
+					"nick": "Talia",
+					"role": 1,
+					"fingerprint": "6A38"
+				}
+			}
+		},
+		{
+			"id": "H02",
+			"desc": "Inconnu avec le lien : présentation valide (le chef décide)",
+			"receiver_now": 1796000082,
+			"len": 200,
+			"hex": "010400006e7a1cdd29b0b78fd13af4c5598feff4ef2a97166e3ca6f2e4fbfccd80505bf1000000026b0cc952bce059bf5b2ab7a91f3e863acf0c84d3ebbe04ca8490094b052b5b15afab1743b1d4efcf203962ae869ab28842e13441d81cf9c840d7955dc50dd5441acc953efefd3559496c6a593b1ce509af7a3b36c7e8b3ac2b16529e47ff13b25d5950904d4af051af29e07fe06fef869ab99757d440f7c1044b3587238da293fcbede94599c6296ca6348a1a66470d3b5c2ee331a932d5d6601b454f4ce7d0c",
+			"expect": {
+				"result": "accepte",
+				"fields": {
+					"nick": "Kael",
+					"role": 6,
+					"fingerprint": "7599"
+				}
+			}
+		},
+		{
+			"id": "H03",
+			"desc": "Pseudo « <img> »",
+			"receiver_now": 1796000083,
+			"len": 200,
+			"hex": "010400006e7a1cdd29b0b78fd13af4c5598feff4ef2a97166e3ca6f2e4fbfccd80505bf1000000036b0cc953bce059bf5b2ab7a91f3e863acf0c84d3ebbe04ca8490094b052b5b15afab17434ec1fbdf90f5cd3c1381bcbc5e96055a43f4da4c66a944b6a88c38a53b6651561a24ac59e697b6d72d0ce20470edf2ccd3d3131099ff9ba4780ff0fce9d9414955996a0085e3758705531ca00a453a6acb74b1d16c4a4e499ea03edca237cf0cd37102672fff7de87b8569f8d326498ee5c7ed61982381711fedd001",
+			"expect": {
+				"result": "non_conforme",
+				"step": "H",
+				"reason": "pseudo hors alphabet"
+			}
+		},
+		{
+			"id": "H04",
+			"desc": "role = 12",
+			"receiver_now": 1796000084,
+			"len": 200,
+			"hex": "010400006e7a1cdd29b0b78fd13af4c5598feff4ef2a97166e3ca6f2e4fbfccd80505bf1000000046b0cc954bce059bf5b2ab7a91f3e863acf0c84d3ebbe04ca8490094b052b5b15afab17432aed92ce11a163a7cccc66190872297c99decb13f7c8b13f0d1b41b81484b680c0f268640a2c65bfefda97b703a1792ce6327fae840225da303c62085bc47961a44b35db58159e3c3302c8c9f1d722584e54a7af818349692d621d447f9488ec5bb6fe7f5d1d61a4e4b2b179548216f3c45eba3f8dde1fb53934250b",
+			"expect": {
+				"result": "non_conforme",
+				"step": "H",
+				"reason": "role hors énumération"
+			}
+		},
+		{
+			"id": "H05",
+			"desc": "nick_len = 0",
+			"receiver_now": 1796000085,
+			"len": 200,
+			"hex": "010400006e7a1cdd29b0b78fd13af4c5598feff4ef2a97166e3ca6f2e4fbfccd80505bf1000000056b0cc955bce059bf5b2ab7a91f3e863acf0c84d3ebbe04ca8490094b052b5b15afab174360a0796447d296e7be9ea67f38e91dc21df9d55fbd4601bc8db49e06bad81649bdf68d5a80f003f28f0702ebe7bb29f1be676279a44890932dcd3508920ea10694fd32130e02c2b088a7301ca9c1245893b879083067db975089a71357b2d4c607eeb21579034a8561c8ca07b8060cd6602064cd9dc187ca6b02d50f",
+			"expect": {
+				"result": "non_conforme",
+				"step": "H",
+				"reason": "nick_len hors bornes"
+			}
+		},
+		{
+			"id": "H06",
+			"desc": "Bourrage non nul",
+			"receiver_now": 1796000086,
+			"len": 200,
+			"hex": "010400006e7a1cdd29b0b78fd13af4c5598feff4ef2a97166e3ca6f2e4fbfccd80505bf1000000066b0cc956bce059bf5b2ab7a91f3e863acf0c84d3ebbe04ca8490094b052b5b15afab1743e12b18da9cb6cf547d53bfa90efc48bd2c09977b37a2f383e9a6461311be7ab5f68ce59672089a9dbfc466f712a10a37b0dce08a805d2c29c308ba25ae1145fcb11afa17fcd254f3d0379c83b55486bf31246e7678c396a02eb95c957c74b2c58ffc009da5f7141345807d225d18ff674c6df1e6332b24edc9846103",
+			"expect": {
+				"result": "non_conforme",
+				"step": "H",
+				"reason": "bourrage non nul"
+			}
+		},
+		{
+			"id": "H07",
+			"desc": "Chiffrée pour une autre clé que celle du chef",
+			"receiver_now": 1796000087,
+			"len": 200,
+			"hex": "010400006e7a1cdd29b0b78fd13af4c5598feff4ef2a97166e3ca6f2e4fbfccd80505bf1000000076b0cc957bce059bf5b2ab7a91f3e863acf0c84d3ebbe04ca8490094b052b5b15afab1743807532e0c9f82219ff26daf173a9043182c8238f9d0b14ed6fdc4347563bebf9eeb8465d1565b8f6eb589a4248e55842047aeb0108bf2162829765d44798e089320e1985f43e80ff3daf673f7a644ce48f59a62e52b340f77d7914fe92cafac5b3b1d6a4edd6bc3bea407814ba71f229a35ad265c30e725e1fafee03",
+			"expect": {
+				"result": "non_conforme",
+				"step": "H",
+				"reason": "déchiffrement"
+			}
+		}
+	],
+	"relay": [
+		{
+			"id": "R01",
+			"desc": "Le chef crée le salon et se joint",
+			"at_ms": 0,
+			"now": 1796000000,
+			"kind": "jonction",
+			"from": "Vortex",
+			"t": 1796000000,
+			"proof": "54668cab24c2eb288c04cde9fd914b51f7e3a70c78771bda7aa5e1c10b31e656",
+			"sig": "77263576900f5fd88c5c40bd2b0e9a379f4c95efb2beba5c12169c19f650282be51dbce9e0cde924a2e2d8ec9755e2ba382efc8b82795f8d09f4f9a396a16c09",
+			"got": {
+				"action": "accepter",
+				"state": "admis"
+			}
+		},
+		{
+			"id": "R02",
+			"desc": "Talia se joint avec le lien",
+			"at_ms": 1000,
+			"now": 1796000001,
+			"kind": "jonction",
+			"from": "Talia",
+			"t": 1796000001,
+			"proof": "1cf1cc3a644355df8cee4b89240729c7139dd6456e4db792347bb2998acaab40",
+			"sig": "2558445fdd2516c04e5ec08fdd428525ec5638632b5cfaf99144c8c00d4d2d6d1ed0963219301a434a3f0fb9883eb4a206111b430710a8affd5be0f784c84e0f",
+			"got": {
+				"action": "accepter",
+				"state": "attente"
+			}
+		},
+		{
+			"id": "R03",
+			"desc": "Talia se présente",
+			"at_ms": 1500,
+			"kind": "message type 4",
+			"from": "Talia",
+			"len": 200,
+			"hex": "010400008139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394000003e96b0cc901052a50773ac8d91773f2dc9662e12f0defe915e415b8a1c8e20a5a3d6ab2b84383ee6e70fe09f8b32fea9a377522e02b7d6b4b46a2e72d794b818b7bb5d464b23a71a70cc3429f4cd446583f35f0d9a847f07921b65b07ff12f3b5761ed3a92a9046d1c86271e265c40bfab9fd45f6dcb545c8c4c7724d83a35129c852f37253e02d0d03fcb78f3f333c72ea9079cb5cf8d5dcb38c1f07767cd1d70f",
+			"got": {
+				"action": "transmettre",
+				"to": [
+					"Vortex"
+				]
+			}
+		},
+		{
+			"id": "R04",
+			"desc": "Talia se présente encore (< 10 s)",
+			"at_ms": 4000,
+			"kind": "message type 4",
+			"from": "Talia",
+			"len": 200,
+			"hex": "010400008139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394000003ea6b0cc904052a50773ac8d91773f2dc9662e12f0defe915e415b8a1c8e20a5a3d6ab2b843c7c1ef93e31321bf1dc5c7bf549c0852df54134cee76951ed85911ac96b6e5a8ad9a4b12c08908caec97bc696ee317fd7fb07d63fe0f62c4fce86873eaf7e4aefdff7e194ac422013ff0f5950ae15e52234b9bf80cd7bf4364f748c2e62cb172401e004f0ce529e8590b026145cfd94c080617a525a6d34d70ba130b",
+			"got": {
+				"action": "jeter",
+				"reason": "présentation trop rapprochée"
+			}
+		},
+		{
+			"id": "R05",
+			"desc": "Le chef admet Talia",
+			"at_ms": 5000,
+			"kind": "message type 2",
+			"from": "Vortex",
+			"len": 200,
+			"hex": "010200008a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000003e96b0cc905018139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000028677fb90453af9c243200549183b46551d0731a806e00eff06a8509663263aab59a65795650335b7b63bcf727871d5a41aaef4aa4e48729ef0c9caa68d5a007",
+			"got": {
+				"action": "exécuter",
+				"effect": "admission de Talia"
+			}
+		},
+		{
+			"id": "R06",
+			"desc": "Le chef remet la clé (époque 1) à Talia",
+			"at_ms": 5100,
+			"kind": "message type 3",
+			"from": "Vortex",
+			"len": 200,
+			"hex": "010300018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000003ea6b0cc9058139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b3947ba9c865f364fcefdfd5bed203484dce21e611448147b89a0df61190b0cd2c97c4f356d8d354c3d0fa3ac98c931f570ed2cf58a72b23e9165ad740440c9f5b47e01e364696219db7ef928039cf67fc7feceb730b6cad3a0cb2fa42d6b20f178765dc70370e00b3746a41e5c5ed67470ccca7df5c725de4faeb3ba004",
+			"got": {
+				"action": "transmettre",
+				"to": [
+					"Talia"
+				]
+			}
+		},
+		{
+			"id": "R07",
+			"desc": "Talia émet son état",
+			"at_ms": 6000,
+			"kind": "message type 1",
+			"from": "Talia",
+			"len": 200,
+			"hex": "010100018139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394000003eb6b0cc906533cedbdcb380c0412490800103b92bd83288642eb6e42b0d576481254bf5bd4ac39b5c982ee93cb1171d7cfc81df6016f706cbc65e35fccf627e3832e84a973b248353511eaf3c806978b684a947f2e4e4dbb81872d5563a04018b911b7dfe7066a5978d7239600f29d0616ca4e7a6c0caab3c8b0f530f40f1447c72f01004cbb5bc6ff352c5adc256c083cea5ebb52bfe13bfefc3559fb2887350f",
+			"got": {
+				"action": "diffuser",
+				"to": [
+					"Vortex"
+				]
+			}
+		},
+		{
+			"id": "R08",
+			"desc": "Iskra se joint",
+			"at_ms": 7000,
+			"now": 1796000007,
+			"kind": "jonction",
+			"from": "Iskra",
+			"t": 1796000007,
+			"proof": "c3403ea63a9bd23d5e864bfefda8cab78a00dfdd3188e118852dcf537eba129c",
+			"sig": "c273fa0fec43408d081798b1ba54fe10695bca9844e2b81c1d56b56d5a319922122a6bb048a565529e0e298a2cc17bbb6e4d595c93ed7ffda54db818b5561601",
+			"got": {
+				"action": "accepter",
+				"state": "attente"
+			}
+		},
+		{
+			"id": "R09",
+			"desc": "Le chef admet Iskra",
+			"at_ms": 7100,
+			"kind": "message type 2",
+			"from": "Vortex",
+			"len": 200,
+			"hex": "010200008a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000003eb6b0cc90701ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000076a628155d4c5b007c051832be3d59a598c000ef7dd818e795a20d115182c1ec1e2664b061a69e11031a84ba165d71b754b447866f9e8b1fe457eb094c54cb0d",
+			"got": {
+				"action": "exécuter",
+				"effect": "admission de Iskra"
+			}
+		},
+		{
+			"id": "R10",
+			"desc": "Le chef remet la clé à Iskra",
+			"at_ms": 7200,
+			"kind": "message type 3",
+			"from": "Vortex",
+			"len": 200,
+			"hex": "010300018a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000003ec6b0cc907ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1da32c663ff1663625f34bff81698c71093d7ec954353086c853b38b506ea288f99287d5609b660ac345d5a21335fc181b011fd2b607afbb22ea84ff5f5d77455795d6c76d40a44043a29e1293f4d0ca991dcf3f06f3cf3e8ce263bb36d6c77cbb77bd4407781158c00b07f119a7686be9780a789fc2927242da9400f",
+			"got": {
+				"action": "transmettre",
+				"to": [
+					"Iskra"
+				]
+			}
+		},
+		{
+			"id": "R11",
+			"desc": "Iskra émet son état",
+			"at_ms": 8000,
+			"kind": "message type 1",
+			"from": "Iskra",
+			"len": 200,
+			"hex": "01010001ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1000003e96b0cc908cdd6a8cc8a686adf80bf882efdc5ca5bc6bcb7084d2d45c9d06bf3eabf3a36d158fe3be1b6e70864cad095bc7a2e8d49049cf889265049abfb83ff4696cdc55b442cb779a88343ef06c42dad9f3c493ade046716cac9fa555ac0654a108bfef72cbfb6934b604035a50dc674998c40de51f039b69f9fa0fb85e064fafb1d1a0598a5b7df1a5f7a669b7bead85cae93a911163fd14d11f752e073ab00",
+			"got": {
+				"action": "diffuser",
+				"to": [
+					"Vortex",
+					"Talia"
+				]
+			}
+		},
+		{
+			"id": "R12",
+			"desc": "Talia, 2 s après sa dernière trame diffusée → faute 1",
+			"at_ms": 8000,
+			"kind": "message type 1",
+			"from": "Talia",
+			"len": 200,
+			"hex": "010100018139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394000003ec6b0cc9089fc2e7809241f7e8a1244c6b54d9970b90966d774b2ab198e8055688bacc28eec1d85d60faa43537458542e129641bb30d9c623e0b5125c5400f01e41cc8fe10be50edadaefe0342ae9d05a51008f4cc9225a38a83f49809a98bf344943ff31182eadc00972fbe1725e5d9386aefd254cf4229eae4462cdfc04e3a1e3c3ce7f5294fd22e3d4f14d4ae34edc1dd85ea8eedf547452f87d1033f64060d",
+			"got": {
+				"action": "jeter",
+				"reason": "cadence, faute 1"
+			}
+		},
+		{
+			"id": "R13",
+			"desc": "Talia, 2,5 s après sa dernière trame diffusée",
+			"at_ms": 8500,
+			"kind": "message type 1",
+			"from": "Talia",
+			"len": 200,
+			"hex": "010100018139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394000003ed6b0cc908a77cb424bc6c6c3b6040ee6e92543d8b88f037eb7f03cbe53d6d731218ff83aa4d7142d7e8c870b75d0a7b3ba6d6a03b18e96aa1a31b169678374c69c10a9f10ad7d9193006f7238bfed0143f78240da747f991637dcc404fa075e1df95340f47e055732212cc1df45ca32090cb64754a6602b0034d0d670dae53733931f32a4b58115b736710e4da989da9125f1c549b4de10ad02a1296f7738b305",
+			"got": {
+				"action": "diffuser",
+				"to": [
+					"Vortex",
+					"Iskra"
+				]
+			}
+		},
+		{
+			"id": "R14",
+			"desc": "Un inconnu qui a le lien se joint",
+			"at_ms": 9000,
+			"now": 1796000009,
+			"kind": "jonction",
+			"from": "Intrus",
+			"t": 1796000009,
+			"proof": "e3b36c214025a9617cf0d2869d713003b4a1874680a2d01c1780100dc97aef94",
+			"sig": "2d3017e7f274b0519ca1252df5a338ba7344b48ef23415bf3b8ab1c7b2d7301c1414728e50a3863440dab3aba7cd41e48d1323abaefb6920c923b634e6bacd08",
+			"got": {
+				"action": "accepter",
+				"state": "attente"
+			}
+		},
+		{
+			"id": "R15",
+			"desc": "L'inconnu émet un état depuis la salle d'attente",
+			"at_ms": 9100,
+			"kind": "message type 1",
+			"from": "Intrus",
+			"len": 200,
+			"hex": "010100016e7a1cdd29b0b78fd13af4c5598feff4ef2a97166e3ca6f2e4fbfccd80505bf1000003e96b0cc9094b9a5048f02316ab64089f76da3a566b1c9dcff38537c8e55b9428e85a12333df9752703001b878f612494178a19c9ec4b72c731439370fc196faea87ce2e85fd5fabeb8bfcca676cc9329f2c68975cdeaab1b1815518e3c260901b80a017be4acad10893c136f17271f4fb3dbb6fb41083899ceeba331f60e251b2a1cda50c455484195936618199f1a153bd6a971e9d47f2242618356376afaf30e",
+			"got": {
+				"action": "fermer",
+				"code": 1008,
+				"reason": "état envoyé depuis la salle d'attente"
+			}
+		},
+		{
+			"id": "R16",
+			"desc": "Orin se joint",
+			"at_ms": 9200,
+			"now": 1796000009,
+			"kind": "jonction",
+			"from": "Orin",
+			"t": 1796000009,
+			"proof": "9372a51bab73f900dc9b9ddd6f0b45e981e6432d10fee723d7e8fb542f5834cd",
+			"sig": "2495cb3aea6a8dfa284ff14db2f4bb33b8fd0f4d26876bb171a020a339735fd290527ae4bd685fefd8c322b1f246780d9b6a9f515452b878ed2afc66e791a307",
+			"got": {
+				"action": "accepter",
+				"state": "attente"
+			}
+		},
+		{
+			"id": "R17",
+			"desc": "Orin envoie un ordre « admettre Orin », signé par lui",
+			"at_ms": 9300,
+			"kind": "message type 2",
+			"from": "Orin",
+			"len": 200,
+			"hex": "01020000ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000003e96b0cc90901ca93ac1705187071d67b83c7ff0efe8108e8ec4530575d7726879333dbdabe7c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000033ee27c0b91b29fa5a2c3b2dfbeb871a7fdbdc301652d1b39b91c913a2bda9947aabe3c9fd64fce57c2014dd6dc873f4f3e30fae73f44c2b16499a955a15b90a",
+			"got": {
+				"action": "fermer",
+				"code": 1008,
+				"reason": "ordre d'un non-chef"
+			}
+		},
+		{
+			"id": "R18",
+			"desc": "Le chef exclut Iskra",
+			"at_ms": 10000,
+			"kind": "message type 2",
+			"from": "Vortex",
+			"len": 200,
+			"hex": "010200008a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000003ed6b0cc90a02ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000079367de90174e7b16f1dd7c3bd36eafe6366d533334f70324390387298bc85891900a0feb64f4abe22d0059ff2e338a4a7d42893e6d1ad71dde0fac676ac1909",
+			"got": {
+				"action": "exécuter",
+				"effect": "Iskra : socket coupé, clé bannie"
+			}
+		},
+		{
+			"id": "R19",
+			"desc": "Rejeu de l'ordre R18",
+			"at_ms": 10100,
+			"kind": "message type 2",
+			"from": "Vortex",
+			"len": 200,
+			"hex": "010200008a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000003ed6b0cc90a02ed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000079367de90174e7b16f1dd7c3bd36eafe6366d533334f70324390387298bc85891900a0feb64f4abe22d0059ff2e338a4a7d42893e6d1ad71dde0fac676ac1909",
+			"got": {
+				"action": "jeter",
+				"reason": "ordre : rejeu (seq)"
+			}
+		},
+		{
+			"id": "R20",
+			"desc": "Le chef remet la clé (époque 2) à Iskra exclue",
+			"at_ms": 10200,
+			"kind": "message type 3",
+			"from": "Vortex",
+			"len": 200,
+			"hex": "010300028a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000003ee6b0cc90aed4928c628d1c2c6eae90338905995612959273a5c63f93636c14614ac8737d126b4f991bdf3eec20ff6cae2f394ac92a8388a1635ab5aebf3692f293303d0406298984646da6da9120c599c199230bf8ed78e2a136d94e405d1086a20ec4657f15d5b5eb0f202d2472f6bdac5f5324ebcf57cc98a6c12ca336040c5d978abadb18cc2eaf3553683614ed05f2d59426eae58f73b6de455001efdd606",
+			"got": {
+				"action": "jeter",
+				"reason": "destinataire absent ou non admis"
+			}
+		},
+		{
+			"id": "R21",
+			"desc": "Le chef remet la clé (époque 2) à Talia",
+			"at_ms": 10300,
+			"kind": "message type 3",
+			"from": "Vortex",
+			"len": 200,
+			"hex": "010300028a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c000003ef6b0cc90a8139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b3949f4ec18b50b08849bf3bd02a963a062940ae676c5e700deefc8928403d6c5bfde40c12fe0375c3747a79ce8b29b93e6c568b032760ddf31d9189955aa651be374c8b6a65b4719baa6febd8583206d9f4999cd5ac153a63050a38c5177845d458ffe0e5c5ab0dd2a2d571a3518002d7d53a1ffeb51d1880f1956eca05",
+			"got": {
+				"action": "transmettre",
+				"to": [
+					"Talia"
+				]
+			}
+		},
+		{
+			"id": "R22",
+			"desc": "Iskra revient avec la même clé",
+			"at_ms": 11000,
+			"now": 1796000011,
+			"kind": "jonction",
+			"from": "Iskra",
+			"t": 1796000011,
+			"proof": "b6c84036ed91ea05d43aad390999dc21c51a1bbba9833ec810caf1b3d4df57a8",
+			"sig": "90dc887781192a1c2efdcf3e552be3fabf7c6b5dc5b37967f5c27e1550dcb22d5ddbcc046fa56af1004e6ce992ce0b6a81229064acd028334a0b6e9e0b889208",
+			"got": {
+				"action": "refuser",
+				"reason": "clé bannie"
+			}
+		},
+		{
+			"id": "R23",
+			"desc": "Iskra revient avec de nouvelles clés",
+			"at_ms": 11100,
+			"now": 1796000011,
+			"kind": "jonction",
+			"from": "Iskra2",
+			"t": 1796000011,
+			"proof": "afcaae2e3295bd5bf11423cd22910b72bdf62ddc9a80d791e2d4b48917ec26c3",
+			"sig": "9bb2098db1c2cdf097e1663ba8e3093a1949aa7e774395a454aac338cce7250d9bfd2b2f4991c9eec356f716c1c877a83b92a43a40950bbb1656992ac511800e",
+			"got": {
+				"action": "accepter",
+				"state": "attente"
+			}
+		},
+		{
+			"id": "R24",
+			"desc": "Talia émet (époque 2) : Iskra ne reçoit rien",
+			"at_ms": 11200,
+			"kind": "message type 1",
+			"from": "Talia",
+			"len": 200,
+			"hex": "010100028139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394000003ee6b0cc90bfbadc37d4a3e33032bea767ffbfaf935a57062657739406ff68fb524b5e0d9a697ec6a0e206633202779d00cdda1cf8330ea97a93c0efb50886747d5eecdcf7fc73335da018a37f7e76a0a75f37c0f98b11c58aa6663d24c51991cee976f2d932090c71340fa7146a37ecc11872947c443e0ced4bf4460d8fc070695dcb8d17524028316dcebffd60e17998d06ba8f9748398b1134f8f6c729f7bd0f",
+			"got": {
+				"action": "diffuser",
+				"to": [
+					"Vortex"
+				]
+			}
+		},
+		{
+			"id": "R25",
+			"desc": "Jonction avec une preuve fausse",
+			"at_ms": 11300,
+			"now": 1796000011,
+			"kind": "jonction",
+			"from": "Orin",
+			"t": 1796000011,
+			"proof": "0000000000000000000000000000000000000000000000000000000000000000",
+			"sig": "f74a89b7f2ce0e2ff7b4179e132ec00263efcc20ed24bbdc561e695c90db6c67f3c9333172e952f9499cf021585e6f8838dea33edf3ebdba6a80b657dcc71003",
+			"got": {
+				"action": "refuser",
+				"reason": "preuve invalide"
+			}
+		},
+		{
+			"id": "R29",
+			"desc": "Intrus avec la clé du chef, signée avec sa propre clé",
+			"at_ms": 11350,
+			"now": 1796000011,
+			"kind": "jonction",
+			"from": "Orin",
+			"pub": "8a88e3dd7409f195fd52db2d3cba5d72ca6709bf1d94121bf3748801b40f6f5c",
+			"t": 1796000011,
+			"proof": "a74a3385f5aea377106238913dd927f047b5bbf108957fc911797e390028f03b",
+			"sig": "aac9799787b0ad441e7e72fba5af5233cd3c214767a1079aab2d022fb488e424b4f8e9c8ef04db4ca46fc040bd12f40187128c925459dbb5ffd0703725c3ed03",
+			"got": {
+				"action": "refuser",
+				"reason": "signature de jonction invalide"
+			}
+		},
+		{
+			"id": "R26",
+			"desc": "Jonction avec t décalé de 61 s",
+			"at_ms": 11400,
+			"now": 1796000011,
+			"kind": "jonction",
+			"from": "Orin",
+			"t": 1795999950,
+			"proof": "092176f1c33777a442ebf3bdc629b4b3a137b7b764d0e32bbfe41bc48f281d4e",
+			"sig": "e37f8f500a3e2313cf7d920578d21c02dfc65b3ffec6da1672bf5de12330c77828b8daa575f22ae90914db0ea40c950f9fa0a805bcf59783fea3f5959328ce00",
+			"got": {
+				"action": "refuser",
+				"reason": "horodatage hors ±60 s"
+			}
+		},
+		{
+			"id": "R27",
+			"desc": "Nouvelle clé après l'expiration du lien",
+			"at_ms": 11500,
+			"now": 1796007201,
+			"kind": "jonction",
+			"from": "Orin",
+			"t": 1796007201,
+			"proof": "ecd9ac76f6831f5f2001097f9daa1ece91151147ae175f6650efbf7795153399",
+			"sig": "f830e38c2db06d19212e68c8ddfcd558d3180d9c4ee796159085943516c1711c18f36d63169331101aa831e1591725ab02da0f1b718f65a8e4229041ca851201",
+			"got": {
+				"action": "refuser",
+				"reason": "invitation expirée"
+			}
+		},
+		{
+			"id": "R28",
+			"desc": "Talia envoie 199 octets",
+			"at_ms": 12000,
+			"kind": "message type 1",
+			"from": "Talia",
+			"len": 199,
+			"hex": "010100028139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394000003ef6b0cc90c4dabb3c34a827def58c8fcb918d3fb8f4f0d703948151c7250396eb4024b5081bbf23e2db7b576581d17fa08521cf51595d733e3763045da6427974e5a174af56d8be532c8ec1d71a4a4d93f456d2e50c6df3604cf55de93a8b4818fa2747bb9346a448dfcebe07a155cc8c4d014ed1b37dba06a9f3be265726b25196959346f2c959e85782f34dc0faaf91b317ebfb7fcdaa930448602cb555043",
+			"got": {
+				"action": "fermer",
+				"code": 1009,
+				"reason": "taille"
+			}
+		}
+	]
+}

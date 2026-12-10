@@ -1,0 +1,38 @@
+{
+	"name": "wingpulse-workspace",
+	"private": true,
+	"type": "module",
+	"description": "WingPulse : protocole v1, relais (Node, Cloudflare), plugin de l'appli et extension Stream Deck.",
+	"license": "MPL-2.0",
+	"engines": {
+		"node": ">=24"
+	},
+	"workspaces": [
+		"core",
+		"relay/node",
+		"relay/cloudflare",
+		"plugin",
+		"streamdeck"
+	],
+	"scripts": {
+		"test": "node --test \"core/test/**/*.test.ts\" \"relay/node/test/**/*.test.ts\" \"relay/cloudflare/test/**/*.test.ts\" \"plugin/test/**/*.test.ts\" \"streamdeck/test/**/*.test.ts\" \"tools/test/**/*.test.ts\"",
+		"typecheck": "tsc -p core && tsc -p relay/node && tsc -p relay/cloudflare && tsc -p plugin && tsc -p streamdeck",
+		"vectors": "node tools/vecteurs/generer.mjs",
+		"relay": "node relay/node/src/main.ts",
+		"plugin:package": "node tools/package-plugin.mjs",
+		"plugin:zip": "node tools/zip-plugin.mjs",
+		"overlay:build": "dotnet publish plugin/overlay-window/WingPulseOverlay.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true -o plugin/overlay-window",
+		"announce:key": "node tools/annonce.mjs key",
+		"announce": "node tools/annonce.mjs sign",
+		"streamdeck:package": "node tools/package-streamdeck.mjs",
+		"relay:cf": "npm exec -w relay/cloudflare -- wrangler dev --local --ip 127.0.0.1 --port 8788",
+		"deploy:cf": "node tools/deployer-cloudflare.mjs",
+		"install:relay": "node tools/installer-relais.mjs",
+		"relay:test": "node tools/essai-relais.ts"
+	},
+	"devDependencies": {
+		"@types/node": "^24.19.4",
+		"@types/ws": "^8.18.2",
+		"typescript": "5.9"
+	}
+}

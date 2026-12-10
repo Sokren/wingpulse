@@ -1,0 +1,66 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+	"UUID": "com.wingpulse.streamdeck",
+	"Name": "WingPulse",
+	"Version": "0.1.0.0",
+	"Author": "WingPulse",
+	"Description": "Demandes de médecin et de renfort de ton groupe WingPulse, sans quitter le jeu. Demands for a medic or backup in your WingPulse group, without leaving the game.",
+	"Category": "WingPulse",
+	"CategoryIcon": "imgs/category",
+	"Icon": "imgs/plugin",
+	"CodePath": "bin/plugin.js",
+	"PropertyInspectorPath": "ui/settings.html",
+	"SDKVersion": 2,
+	"Software": { "MinimumVersion": "7.1" },
+	"Nodejs": { "Version": "24" },
+	"OS": [
+		{ "Platform": "windows", "MinimumVersion": "10" },
+		{ "Platform": "mac", "MinimumVersion": "13" }
+	],
+	"Actions": [
+		{
+			"UUID": "com.wingpulse.streamdeck.medic",
+			"Name": "Médecin",
+			"Tooltip": "Appui : appeler un médecin. Appui long : annuler.",
+			"Icon": "imgs/medic",
+			"Controllers": ["Keypad"],
+			"States": [{ "Image": "imgs/medic", "ShowTitle": false }],
+			"UserTitleEnabled": false
+		},
+		{
+			"UUID": "com.wingpulse.streamdeck.backup",
+			"Name": "Renfort",
+			"Tooltip": "Appui : demander du renfort. Appui long : annuler.",
+			"Icon": "imgs/backup",
+			"Controllers": ["Keypad"],
+			"States": [{ "Image": "imgs/backup", "ShowTitle": false }],
+			"UserTitleEnabled": false
+		},
+		{
+			"UUID": "com.wingpulse.streamdeck.presence",
+			"Name": "Présence",
+			"Tooltip": "En pause (10 min sans variation) : appui pour reprendre.",
+			"Icon": "imgs/presence",
+			"Controllers": ["Keypad"],
+			"States": [{ "Image": "imgs/presence", "ShowTitle": false }],
+			"UserTitleEnabled": false
+		},
+		{
+			"UUID": "com.wingpulse.streamdeck.requests",
+			"Name": "Demandes du groupe",
+			"Tooltip": "Stream Deck + : demandes de médecin et de renfort des alliés.",
+			"Icon": "imgs/requests",
+			"Controllers": ["Encoder"],
+			"Encoder": {
+				"layout": "layouts/canvas.json",
+				"TriggerDescription": {
+					"Rotate": "Défiler les demandes",
+					"Push": "J'y vais / Soigné",
+					"Touch": "J'y vais / Soigné",
+					"LongTouch": "Je n'y vais plus"
+				}
+			},
+			"States": [{ "Image": "imgs/requests" }]
+		}
+	]
+}
