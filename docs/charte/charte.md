@@ -20,8 +20,7 @@ can see who needs help.
 
 - **No combat signal**: no damage taken, no missile or proximity warning, no weapons, no countermeasures, no shield
   faces. Not as an option, not off by default, not "for PvE".
-- **No location, for now**: no position, zone, system, planet, altitude, speed or heading, nor anything that would let
-  someone guess it. If the game's API ever provides a location, WingPulse may show it, after prior notice in this charter.
+- **Location only from the game's API**: a position, zone, system, planet, altitude, speed or heading is shown only if the game's API provides it. It is never read from the game's memory or files. Nothing that would let someone guess a location is added otherwise.
 - **No in-game action**: nothing is triggered remotely, not even lights or emotes. The tool reads; it never acts.
 - **No keyboard or mouse reading**, no system hook, no reading of the game's memory or files. The only source is the
   game's local API, read through the SC Telemetry Deck app with a read-only token.
@@ -66,7 +65,6 @@ only:
 
 - **Mode icon**: on foot or in FPS, health; in a vessel, hull and shield.
 - **Display by role**: the medic sees more health detail; the engineer sees vessel details.
-- **Player location**: see "No location, for now" (§1). Nothing will be added without prior notice.
 
 ### 3. What WingPulse does not protect
 
@@ -105,9 +103,7 @@ groupe, pour que le médecin voie qui a besoin de lui.
 
 - **Aucun signal de combat** : ni dégâts reçus, ni alerte de missile ou de proximité, ni armes, ni contre-mesures,
   ni faces de bouclier. Pas même en option, pas même désactivé par défaut, pas même « pour le PvE ».
-- **Aucun lieu, pour l'instant** : ni position, ni zone, ni système, ni planète, ni altitude, ni vitesse, ni cap, ni rien qui
-  permette de le deviner. Si l'API du jeu fournit un jour une localisation, WingPulse pourra la montrer, après un
-  avis préalable dans cette charte.
+- **Lieu, seulement via l'API du jeu** : une position, une zone, un système, une planète, une altitude, une vitesse ou un cap ne s'affichent que si l'API du jeu les fournit. Jamais en lisant la mémoire ou les fichiers du jeu. Sans cela, rien qui permette de deviner un lieu n'est ajouté.
 - **Aucune action dans le jeu** : rien ne se déclenche à distance, pas même un phare ou une emote. L'outil lit, il
   n'agit pas.
 - **Aucune lecture du clavier ou de la souris**, aucun hook système, aucune lecture de la mémoire du jeu ni de ses
@@ -155,7 +151,6 @@ pas lire. Elle contient seulement :
 - **Icône de mode** : en FPS ou à pied, la santé ; en vaisseau, la coque et le bouclier.
 - **Affichage selon le rôle** : le médecin voit davantage d'informations de santé ; l'ingénieur voit le détail des
   vaisseaux.
-- **Localisation des joueurs** : voir « Aucun lieu, pour l'instant » (§1). Rien ne sera ajouté sans avis préalable.
 
 ### 3. Ce que WingPulse ne protège pas
 
