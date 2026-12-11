@@ -12,7 +12,10 @@ relay. The org's medic sees who needs them.
 
 What WingPulse does, will never do and does not protect: [the charter](docs/charte/charte.md).
 
-> Not affiliated with Cloud Imperium Games.
+> This is an unofficial Star Citizen fan site, not affiliated with the Cloud Imperium group of companies. All content
+> on this site not authored by its host or users are property of their respective owners.
+>
+> Official Star Citizen site: [robertsspaceindustries.com](https://robertsspaceindustries.com)
 
 ## Contents
 

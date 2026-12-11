@@ -12,7 +12,13 @@ bout en bout**. Le médecin de l'org voit qui a besoin de lui.
 
 Ce que WingPulse fait, ne fera jamais et ne protège pas : [la charte](docs/charte/charte.md).
 
-> Non affilié à Cloud Imperium Games.
+> This is an unofficial Star Citizen fan site, not affiliated with the Cloud Imperium group of companies. All content
+> on this site not authored by its host or users are property of their respective owners.
+>
+> Ceci est un site de fan non officiel de Star Citizen, non affilié au groupe Cloud Imperium. Tout contenu de ce site
+> qui n'est pas écrit par son auteur ou ses utilisateurs appartient à ses propriétaires respectifs.
+>
+> Site officiel de Star Citizen : [robertsspaceindustries.com](https://robertsspaceindustries.com)
 
 ## Sommaire
 
