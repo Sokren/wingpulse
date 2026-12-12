@@ -10,8 +10,6 @@ bout en bout**. Le médecin de l'org voit qui a besoin de lui.
 - Jamais de position, de cible, de vaisseau ni d'action à distance.
 - Le plugin lit seulement tes données, en lecture seule, à travers l'appli.
 
-Ce que WingPulse fait, ne fera jamais et ne protège pas : [la charte](docs/charte/charte.md).
-
 > This is an unofficial Star Citizen fan site, not affiliated with the Cloud Imperium group of companies. All content
 > on this site not authored by its host or users are property of their respective owners.
 >
@@ -23,6 +21,7 @@ Ce que WingPulse fait, ne fera jamais et ne protège pas : [la charte](docs/cha
 ## Sommaire
 
 - [Fourni tel quel](#fourni-tel-quel)
+- [Ce que WingPulse ne protège pas](#ce-que-wingpulse-ne-protège-pas)
 - [Pour les joueurs](#pour-les-joueurs)
   - [Prérequis](#prérequis)
   - [Installer le plugin](#installer-le-plugin)
@@ -40,6 +39,17 @@ ne garantit aucun support. Chaque org héberge son relais comme elle le veut et 
 Si besoin, tu peux quand même signaler un bug ou proposer une idée dans les
 [issues](https://github.com/Sokren/wingpulse/issues), ou poser une question dans les
 [discussions](https://github.com/Sokren/wingpulse/discussions).
+
+## Ce que WingPulse ne protège pas
+
+- **Les métadonnées** : l'hébergeur du relais voit ton adresse IP, tes heures de connexion et la taille du groupe.
+  Il en répond selon la loi de son pays (en Europe, il est **responsable de ce traitement** au sens du RGPD).
+  L'auteur de WingPulse ne reçoit aucune donnée.
+- **Le passé** : un joueur exclu peut relire ce qu'il avait déjà reçu.
+- **Les mensonges** : un membre peut annoncer de fausses valeurs sur lui-même. Chaque trame est signée : on sait qui a
+  menti, sans pouvoir l'en empêcher.
+- **Les versions modifiées** : le format fixe bloque les modifications maladroites, pas un tricheur déterminé. **Ce
+  n'est pas un anti-triche.**
 
 ## Pour les joueurs
 
@@ -105,7 +115,6 @@ Le relais transmet les trames chiffrées du groupe sans pouvoir les lire. Il ne 
 | `plugin/` | Plugin de l'appli : flux de l'appli, moteur du groupe, page locale |
 | `streamdeck/` | Extension Stream Deck : touches médecin, renfort et présence |
 | `docs/spec/` | Spec du protocole, architecture, vecteurs de test |
-| `docs/charte/` | Charte FR / EN |
 | `docs/guides/` | Guides pas à pas FR / EN |
 | `tools/` | Vecteurs, empaquetage, installation, déploiement et essai du relais |
 
@@ -122,6 +131,6 @@ npm run plugin:zip  # paquet du plugin
 
 ## Licence
 
-[MPL 2.0](LICENSE). La licence ne couvre pas le nom « WingPulse ».
+[MPL 2.0](LICENSE). La licence ne couvre pas le nom « WingPulse » : une version modifiée doit porter un autre nom.
 
 **Logo et icônes :** © Sokren, tous droits réservés. Ils ne sont pas couverts par la licence du projet : on ne peut pas les réutiliser, y compris dans un fork (mets ta propre icône). Cela concerne `assets/icone/` (`wingpulse-formation.svg`, `wingpulse-petit.svg`), `plugin/ui/logo.svg`, `plugin/ui/favicon.svg` et les icônes de l'extension Stream Deck tirées du logo (`imgs/plugin*.png`, `imgs/category*.png`, `ui/logo.svg` du paquet, fabriquées par `tools/package-streamdeck.mjs`).

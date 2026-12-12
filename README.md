@@ -10,8 +10,6 @@ relay. The org's medic sees who needs them.
 - Never a position, a target, a ship or a remote action.
 - The plugin only reads your own data, read-only, through the app.
 
-What WingPulse does, will never do and does not protect: [the charter](docs/charte/charte.md).
-
 > This is an unofficial Star Citizen fan site, not affiliated with the Cloud Imperium group of companies. All content
 > on this site not authored by its host or users are property of their respective owners.
 >
@@ -20,6 +18,7 @@ What WingPulse does, will never do and does not protect: [the charter](docs/char
 ## Contents
 
 - [Provided as is](#provided-as-is)
+- [What WingPulse does not protect](#what-wingpulse-does-not-protect)
 - [For players](#for-players)
   - [Prerequisites](#prerequisites)
   - [Install the plugin](#install-the-plugin)
@@ -37,6 +36,17 @@ no guaranteed support. Each org hosts its relay as it wants and answers for it.
 If you need to, you can still report a bug or suggest an idea in the
 [issues](https://github.com/Sokren/wingpulse/issues), or ask a question in the
 [discussions](https://github.com/Sokren/wingpulse/discussions).
+
+## What WingPulse does not protect
+
+- **Metadata**: whoever hosts the relay sees your IP address, when you connect, and the group size. They are
+  answerable under their own country's law (in Europe, the **data controller** under the GDPR). The author of
+  WingPulse receives no data.
+- **The past**: a removed player can still re-read what they had already received.
+- **Lies**: a member can report false values about themselves. Every frame is signed: we know who lied, but cannot
+  prevent it.
+- **Modified versions**: the fixed format stops clumsy modifications, not a determined cheater. **This is not an
+  anti-cheat.**
 
 ## For players
 
@@ -102,7 +112,6 @@ no logs.
 | `plugin/` | App plugin: app stream, group engine, local page |
 | `streamdeck/` | Stream Deck extension: medic, backup and presence keys |
 | `docs/spec/` | Protocol spec, architecture, test vectors (French) |
-| `docs/charte/` | Charter, FR / EN |
 | `docs/guides/` | Step-by-step guides, FR / EN |
 | `tools/` | Test vectors, packaging, relay install, deployment and test |
 
@@ -119,6 +128,6 @@ npm run plugin:zip  # plugin package
 
 ## License
 
-[MPL 2.0](LICENSE). The license does not cover the name "WingPulse".
+[MPL 2.0](LICENSE). The license does not cover the name "WingPulse": a modified version must use another name.
 
 **Logo and icons:** © Sokren, all rights reserved. They are not covered by the project's license: you may not reuse them, including in a fork (use your own icon). This covers `assets/icone/` (`wingpulse-formation.svg`, `wingpulse-petit.svg`), `plugin/ui/logo.svg`, `plugin/ui/favicon.svg` and the Stream Deck extension icons drawn from the logo (`imgs/plugin*.png`, `imgs/category*.png`, `ui/logo.svg` in the package, made by `tools/package-streamdeck.mjs`).

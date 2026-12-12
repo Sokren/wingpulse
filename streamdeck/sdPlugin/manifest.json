@@ -39,7 +39,7 @@
 		{
 			"UUID": "com.wingpulse.streamdeck.presence",
 			"Name": "Présence",
-			"Tooltip": "En pause (10 min sans variation) : appui pour reprendre.",
+			"Tooltip": "En pause (30 min sans variation) : appui pour reprendre.",
 			"Icon": "imgs/presence",
 			"Controllers": ["Keypad"],
 			"States": [{ "Image": "imgs/presence", "ShowTitle": false }],

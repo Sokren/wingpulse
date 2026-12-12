@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MPL-2.0
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { PAUSE_AFTER_MS, Presence, healthTier, vitalsFrom } from "../src/index.ts";
+import { MEDIC_REQUEST_TTL_MS, PAUSE_AFTER_MS, Presence, healthTier, medicRequestExpired, vitalsFrom } from "../src/index.ts";
 
 test("paliers de santé : seuils (spec §5.1)", () => {
 	const cases: [number, number][] = [[0, 0], [-5, 0], [0.1, 1], [20, 1], [20.1, 2], [40, 2], [40.5, 3], [60, 3], [61, 4], [80, 4], [80.1, 5], [100, 5], [130, 5]];
@@ -51,4 +51,37 @@ test("pause après 10 min sans variation, reprise par geste seulement, « au sol
 	assert.deepEqual(pr.apply({ health: 0, locomotion: "downed" }, PAUSE_AFTER_MS + 7000), { health: 0, locomotion: "downed", paused: true });
 	pr.resume(PAUSE_AFTER_MS + 9000);
 	assert.equal(pr.apply(v, PAUSE_AFTER_MS + 9000).paused, false);
+});
+
+test("pause : un changement de posture la lève, sauf vers « au sol » (arbitrage 19)", () => {
+	const pr = new Presence(0);
+	const v = { health: 4, locomotion: "seated" as const };
+	pr.apply(v, 0);
+	assert.equal(pr.apply(v, PAUSE_AFTER_MS).paused, true);
+	// une variation de santé seule ne suffit pas
+	assert.equal(pr.apply({ health: 3, locomotion: "seated" }, PAUSE_AFTER_MS + 3000).paused, true);
+	// vers « au sol » : la pause reste (un corps abandonné ne relance pas le partage)
+	assert.equal(pr.apply({ health: 0, locomotion: "downed" }, PAUSE_AFTER_MS + 6000).paused, true);
+	// relevé, à pied : le joueur bouge, le partage reprend
+	assert.deepEqual(pr.apply({ health: 3, locomotion: "on_foot" }, PAUSE_AFTER_MS + 9000), { health: 3, locomotion: "on_foot", paused: false });
+	// et le délai repart de ce moment
+	assert.equal(pr.apply({ health: 3, locomotion: "on_foot" }, PAUSE_AFTER_MS + 9000 + PAUSE_AFTER_MS - 1).paused, false);
+});
+
+test("pause : jamais tant qu'une demande est ouverte (arbitrage 19)", () => {
+	const pr = new Presence(0);
+	const v = { health: 2, locomotion: "on_foot" as const };
+	pr.apply(v, 0, true);
+	assert.equal(pr.apply(v, 3 * PAUSE_AFTER_MS, true).paused, false);
+	// la demande close, le délai repart de la clôture
+	assert.equal(pr.apply(v, 3 * PAUSE_AFTER_MS + 3000).paused, false);
+	assert.equal(pr.apply(v, 3 * PAUSE_AFTER_MS + 3000 + PAUSE_AFTER_MS).paused, true);
+	// déjà en pause : ouvrir une demande la lève
+	assert.deepEqual(pr.apply(v, 5 * PAUSE_AFTER_MS, true), { ...v, paused: false });
+});
+
+test("demande de médecin : expire au bout de 30 min (arbitrage 19)", () => {
+	assert.equal(MEDIC_REQUEST_TTL_MS, 30 * 60_000);
+	assert.equal(medicRequestExpired(1000, 1000 + MEDIC_REQUEST_TTL_MS - 1), false);
+	assert.equal(medicRequestExpired(1000, 1000 + MEDIC_REQUEST_TTL_MS), true);
 });

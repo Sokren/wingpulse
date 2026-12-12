@@ -51,7 +51,7 @@ réactive le plugin (l'appli redemande ton accord à chaque changement).
 Désinstallation : supprime le dossier plugins\\WingPulse.
 
 Fourni tel quel, sans garantie ni support (MPL 2.0). Non affilié à Cloud Imperium Games.
-Ce que WingPulse fait et ne fera jamais : docs/charte/charte.md dans le dépôt.
+Ce que WingPulse ne protège pas : README.fr.md dans le dépôt.
 
 
 ENGLISH
@@ -80,7 +80,7 @@ again (the app asks for your approval after every change).
 Uninstall: delete the plugins\\WingPulse folder.
 
 Provided as is, with no warranty and no support (MPL 2.0). Not affiliated with Cloud Imperium Games.
-What WingPulse does and will never do: docs/charte/charte.md in the repository.
+What WingPulse does not protect: README.md in the repository.
 `.replaceAll("\n", "\r\n");
 
 // 2. Les entrées du zip : README puis WingPulse/… (dossier data/ vide laissé de côté : l'appli le crée).

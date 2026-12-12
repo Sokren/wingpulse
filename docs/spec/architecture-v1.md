@@ -72,7 +72,7 @@ Le plugin garde le dernier état et en tire, **toutes les 3 s**, les champs de l
 | `health` | `state.vitals[id=health].percent` | paliers et hystérésis (spec §5.1) |
 | `locomotion` | `state.character.locomotion` (`seated` / `on_foot` / `eva` / `unknown`) | `unknown` → `0xFF` |
 | `locomotion` = 3 (au sol) et `health` = 0 (au sol ou mort) | `state.character.condition` (`alive` / `downed` / `dead` / `unknown`), contrat 1.15.0 | `downed`, ou santé à 0 sans `dead` → posture 3 et santé 0 ; `dead` → santé 0, posture du moment |
-| `presence` | variations de `locomotion`, `seat` et des vitaux | 10 min sans variation → pause ; reprise par un geste |
+| `presence` | variations de `locomotion`, `seat` et des vitaux | 30 min sans variation → pause ; reprise par un geste ou un changement de posture (sauf vers « au sol ») ; jamais avec une demande ouverte |
 
 - « Au sol » et mort : l'appli expose depuis le contrat 1.15.0 (`feat/plugins-securite` 1207ee6, pas encore poussé)
   `condition` et `conditionLabel` dans `GET /api/v1/character` et `state.character` du SSE, droit `read.character`.

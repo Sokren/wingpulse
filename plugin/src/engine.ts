@@ -7,7 +7,7 @@ import type { UpdateChecker, UpdateState } from "./update.ts";
 import {
 	type AppSnapshot, type Bytes, type GroupLabel, type Locomotion, type StateContent, BACKUP_TTL_DEFAULT, CLOSE_EXCLUDED, ChefInbox, ChefSession,
 	type Announce, GROUP_KINDS, GROUP_NAME, Kind, ORG_NAME, SQUAD_MAX,
-	MemberSession, NICK, Presence, ROLE_COUNT, RequestBoard, fingerprint, fromHex, hex, memberId, readHeader, relayUrl,
+	MemberSession, NICK, Presence, medicRequestExpired, ROLE_COUNT, RequestBoard, fingerprint, fromHex, hex, memberId, readHeader, relayUrl,
 	vitalsFrom,
 } from "@wingpulse/core";
 import { RelayLink, SUBPROTOCOL } from "./relay-link.ts";
@@ -26,6 +26,8 @@ export interface EngineOptions {
 	readonly now?: () => number;
 	/** Tests seulement : autorise `ws://` vers 127.0.0.1. */
 	readonly allowLoopbackPlaintext?: boolean;
+	/** Démo locale seulement : délai avant la pause (30 min sinon). */
+	readonly pauseAfterMs?: number;
 	/** Dernier relais saisi pour créer un groupe (gardé d'un lancement à l'autre par `memo.ts`), et son enregistrement. */
 	readonly lastHost?: string | null;
 	readonly onLastHost?: (host: string) => void;
@@ -109,6 +111,7 @@ export class GroupEngine {
 	#medicReq = 0;
 	#backupReq = 0;
 	#backupSinceMs = 0;
+	#medicSinceMs = 0;
 	#reqCounter = 0;
 	#ackMedic: AckState | null = null;
 	#ackBackup: AckState | null = null;
@@ -246,7 +249,7 @@ export class GroupEngine {
 		this.#host = host;
 		this.#myId = hex(await memberId(s.ed.pub));
 		this.#myFp = await fingerprint(s.ed.pub);
-		this.#presence = new Presence(this.#now());
+		this.#presence = new Presence(this.#now(), this.#o.pauseAfterMs);
 		this.#board = new RequestBoard();
 		const rk = await this.#roomId();
 		const link: RelayLink = new RelayLink({
@@ -410,11 +413,12 @@ export class GroupEngine {
 		if (this.#status === "attente") return void this.#sendHello();
 		const ttl = this.#chef ? this.#backupTtl : this.#board.backupTtlMin;
 		if (this.#backupReq && nowMs - this.#backupSinceMs >= ttl * 60_000) this.#backupReq = 0; // le renfort expire
+		if (this.#medicReq && medicRequestExpired(this.#medicSinceMs, nowMs)) this.#medicReq = 0; // le médecin expire (30 min)
 		this.#board.backup(nowMs); // purge les renforts expirés des alliés
 		this.#dropStaleAcks(nowMs);
 		const v = vitalsFrom(this.#snapshot, this.#prevHealth);
 		if (v.health !== null) this.#prevHealth = v.health;
-		const p = this.#presence!.apply(v, nowMs);
+		const p = this.#presence!.apply(v, nowMs, this.#medicReq !== 0 || this.#backupReq !== 0);
 		const content: StateContent = {
 			health: p.health,
 			locomotion: p.locomotion,
@@ -462,7 +466,10 @@ export class GroupEngine {
 	// ---------- gestes du joueur ----------
 
 	requestMedic(): void {
-		if (!this.#medicReq) this.#medicReq = this.#nextReq();
+		if (!this.#medicReq) {
+			this.#medicReq = this.#nextReq();
+			this.#medicSinceMs = this.#now();
+		}
 	}
 	cancelMedic(): void {
 		this.#medicReq = 0;

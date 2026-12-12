@@ -186,11 +186,13 @@ sortie de 0 s'appliquent tout de suite. Seul le palier quitte la machine, jamais
 
 ### 5.2 Règles d'émission
 
-- **Pause** (10 min sans variation, calcul local) : `presence = 1`, et `health` et `locomotion` valent
+- **Pause** (30 min sans variation, calcul local) : `presence = 1`, et `health` et `locomotion` valent
   `0xFF`. *Exception d'« au sol » et de la mort* : `health = 0` est conservé, et `locomotion = 3` aussi (sinon un
-  joueur au sol en pause se lirait « mort »). Toute autre posture en pause est rejetée. La reprise ne se fait que par un geste
-  explicite (bouton ou touche Stream Deck).
-- **Demande de médecin** : bit0 reste à 1 jusqu'à ce que le joueur l'annule. Elle n'est jamais automatique.
+  joueur au sol en pause se lirait « mort »). Toute autre posture en pause est rejetée. La reprise se fait par un geste
+  explicite (bouton ou touche Stream Deck) ou par un changement de posture, sauf vers « au sol » (arbitrage 19, 11/12).
+  Jamais de pause tant que le joueur a une demande ouverte (médecin ou renfort) ; en ouvrir une lève la pause.
+- **Demande de médecin** : bit0 reste à 1 jusqu'à ce que le joueur l'annule, qu'un allié la close (« Soigné »), ou au
+  plus 30 min (arbitrage 19) ; le joueur la relance d'un geste. Elle n'est jamais automatique.
 - **Demande de renfort** : bit1 reste à 1 jusqu'à l'annulation, ou au plus `rf_ttl` minutes. Elle n'est jamais
   automatique et ne porte aucun lieu. La durée est **une option du chef** (5, 10, 15, 30 ou 60 min ; 10 par défaut),
   lue dans sa dernière trame valide ; tant qu'aucune trame du chef n'est reçue, 10 min. Chaque client efface aussi à
